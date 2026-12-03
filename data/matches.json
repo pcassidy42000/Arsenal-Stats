@@ -5,6 +5,237 @@
  "note": "Team stats transcribed from the Full Time card where available; null = not transcribed.",
  "matches": [
   {
+   "date": "2026-12-02",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Brentford",
+   "away": "Arsenal",
+   "opponent": "Brentford",
+   "venue": "A",
+   "score": "1-1",
+   "xg": "1.0-2.4",
+   "image_count": 24,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "1"
+    ],
+    "Expected Goals": [
+     "1.0",
+     "2.4"
+    ],
+    "Shots": [
+     "13",
+     "17"
+    ],
+    "Shots On Target (PSxG)": [
+     "4 (0.9)",
+     "6 (1.2)"
+    ],
+    "Open Play Shots": [
+     "11",
+     "13"
+    ],
+    "Possession": [
+     "50.1%",
+     "49.9%"
+    ],
+    "Passes (Completed)": [
+     "458 (346)",
+     "456 (369)"
+    ],
+    "Field Tilt": [
+     "38.8%",
+     "61.2%"
+    ],
+    "Final Third Entries": [
+     "38",
+     "48"
+    ],
+    "xT Created": [
+     "1.3",
+     "2.2"
+    ],
+    "Progressive Passes": [
+     "20",
+     "21"
+    ],
+    "Dribbles (Successful)": [
+     "16 (6)",
+     "9 (6)"
+    ],
+    "Tackles (Successful)": [
+     "45 (10)",
+     "28 (14)"
+    ],
+    "Interceptions": [
+     "8",
+     "8"
+    ],
+    "Clearances": [
+     "13",
+     "32"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2128250368840606114",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2128250368840606114",
+     "title": "Brentford 1 - 1 Arsenal | Full Time | 1.0 - 2.4 xG",
+     "posted_utc": "2026-12-02T22:10:03.000Z",
+     "images": [
+      {
+       "file": "2026-12-02_brentford_1.jpg",
+       "url": "https://pbs.twimg.com/media/HYkQbbkXcAAaL5s.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_2.jpg",
+       "url": "https://pbs.twimg.com/media/HYkQbbaXgAAQ_oA.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_3.jpg",
+       "url": "https://pbs.twimg.com/media/HYkQbamXYAAvv1s.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_4.jpg",
+       "url": "https://pbs.twimg.com/media/HYkQbaiW8AArQqm.jpg?name=orig&format=jpg"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2128250927572205880",
+     "title": "Brentford 1 (1.0)-(2.4) 1 Arsenal",
+     "posted_utc": "2026-12-02T22:12:16.000Z",
+     "images": [
+      {
+       "file": "2026-12-02_brentford_5.jpg",
+       "url": "https://pbs.twimg.com/media/HYkQ7_tW4AAewzO.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_6.jpg",
+       "url": "https://pbs.twimg.com/media/HYkQ8AaWoAAh81D.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_7.jpg",
+       "url": "https://pbs.twimg.com/media/HYkQ7_sXgAA2MSF.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_8.jpg",
+       "url": "https://pbs.twimg.com/media/HYkQ7_tXcAAEUs3.jpg?name=orig&format=jpg"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2128252186618438053",
+     "title": "Brentford 1 - 1 Arsenal - Passing Networks",
+     "posted_utc": "2026-12-02T22:17:16.000Z",
+     "images": [
+      {
+       "file": "2026-12-02_brentford_9.jpg",
+       "url": "https://pbs.twimg.com/media/HYkSFRYW8AArJ6m.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_10.jpg",
+       "url": "https://pbs.twimg.com/media/HYkSFRYWsAAhJrL.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_11.jpg",
+       "url": "https://pbs.twimg.com/media/HYkSFRIWwAATCg8.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_12.jpg",
+       "url": "https://pbs.twimg.com/media/HYkSFR1WEAAU-Z6.jpg?name=orig&format=jpg"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2128253444687352100",
+     "title": "Arsenal - Attacking Contribution | Brentford 1 - 1 Arsenal",
+     "posted_utc": "2026-12-02T22:22:16.000Z",
+     "images": [
+      {
+       "file": "2026-12-02_brentford_13.jpg",
+       "url": "https://pbs.twimg.com/media/HYkTOfGW4AI7N1k.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_14.jpg",
+       "url": "https://pbs.twimg.com/media/HYkTOe7WAAEMoht.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_15.jpg",
+       "url": "https://pbs.twimg.com/media/HYkTOe9XoAAnW2h.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_16.jpg",
+       "url": "https://pbs.twimg.com/media/HYkTOe2W8AA6kwN.jpg?name=orig&format=jpg"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2128255962326643023",
+     "title": "Brentford 1 - 1 Arsenal - Shot Maps",
+     "posted_utc": "2026-12-02T22:32:17.000Z",
+     "images": [
+      {
+       "file": "2026-12-02_brentford_17.jpg",
+       "url": "https://pbs.twimg.com/media/HYkVg-vXcAAj70l.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_18.jpg",
+       "url": "https://pbs.twimg.com/media/HYkVg_dWgAEq6is.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_19.jpg",
+       "url": "https://pbs.twimg.com/media/HYkVg_NXoAAjtZB.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_20.jpg",
+       "url": "https://pbs.twimg.com/media/HYkVg_aXcAALVSn.jpg?name=orig&format=jpg"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2128258478841930174",
+     "title": "Brentford 1 - 1 Arsenal - Deserve to Win Meter",
+     "posted_utc": "2026-12-02T22:42:17.000Z",
+     "images": [
+      {
+       "file": "2026-12-02_brentford_21.jpg",
+       "url": "https://pbs.twimg.com/media/HYkXzd5W8AAXoOu.jpg?name=orig&format=jpg"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2128260993943744610",
+     "title": "Arsenal's Ground and Air Duels - Brentford (1 - 1) Arsenal",
+     "posted_utc": "2026-12-02T22:52:16.000Z",
+     "images": [
+      {
+       "file": "2026-12-02_brentford_22.jpg",
+       "url": "https://pbs.twimg.com/media/HYkaF70XAAAO09R.jpg?name=orig&format=jpg"
+      },
+      {
+       "file": "2026-12-02_brentford_23.jpg",
+       "url": "https://pbs.twimg.com/media/HYkaF76WcAAnQ6F.jpg?name=orig&format=jpg"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2128264632536027178",
+     "title": "Sometimes variance gets ya, it doesn't feel so good when it happens.",
+     "posted_utc": "2026-12-02T23:06:44.000Z",
+     "images": [
+      {
+       "file": "2026-12-02_brentford_24.jpg",
+       "url": "https://pbs.twimg.com/media/HYkdZuBW8AA5zEO.jpg?name=orig&format=jpg"
+      }
+     ]
+    }
+   ],
+   "report": "2026-12-02_brentford.md",
+   "highlights": "https://www.youtube.com/watch?v=y9hRCYpwOGI"
+  },
+  {
    "date": "2026-11-29",
    "competition": "Premier League",
    "team": "Men",
