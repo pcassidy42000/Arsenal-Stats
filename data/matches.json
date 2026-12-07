@@ -5,6 +5,226 @@
  "note": "Team stats transcribed from the Full Time card where available; null = not transcribed.",
  "matches": [
   {
+   "date": "2026-12-06",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "opponent": "Tottenham",
+   "venue": "A",
+   "score": "1-1",
+   "xg": "1.5-0.7",
+   "image_count": 23,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "1"
+    ],
+    "Expected Goals": [
+     "1.5",
+     "0.7"
+    ],
+    "Shots": [
+     "13",
+     "10"
+    ],
+    "Shots On Target (PSxG)": [
+     "4 (1.3)",
+     "4 (1.1)"
+    ],
+    "Open Play Shots": [
+     "11",
+     "7"
+    ],
+    "Possession": [
+     "38.9%",
+     "61.1%"
+    ],
+    "Passes (Completed)": [
+     "348 (281)",
+     "546 (484)"
+    ],
+    "Field Tilt": [
+     "43.2%",
+     "56.8%"
+    ],
+    "Final Third Entries": [
+     "44",
+     "47"
+    ],
+    "xT Created": [
+     "1.2",
+     "1.8"
+    ],
+    "Progressive Passes": [
+     "23",
+     "25"
+    ],
+    "Dribbles (Successful)": [
+     "13 (6)",
+     "18 (6)"
+    ],
+    "Tackles (Successful)": [
+     "40 (16)",
+     "48 (20)"
+    ],
+    "Interceptions": [
+     "4",
+     "10"
+    ],
+    "Clearances": [
+     "26",
+     "21"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2129642474637238368",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2129642474637238368",
+     "title": "Spurs 1 - 1 Arsenal | Full Time | 1.5 - 0.7 xG",
+     "posted_utc": "2026-12-06T18:21:47.000Z",
+     "images": [
+      {
+       "file": "2026-12-06_tottenham_1.jpg",
+       "url": "https://pbs.twimg.com/media/HY4CinJXoAAuYQ6.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_2.jpg",
+       "url": "https://pbs.twimg.com/media/HY4CioZWoAA2m_k.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_3.jpg",
+       "url": "https://pbs.twimg.com/media/HY4CinJWIAAqJY-.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_4.jpg",
+       "url": "https://pbs.twimg.com/media/HY4CinLXYAAhK6q.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2129643048350908561",
+     "title": "Spurs 1 (1.5)-(0.7) 1 Arsenal",
+     "posted_utc": "2026-12-06T18:24:04.000Z",
+     "images": [
+      {
+       "file": "2026-12-06_tottenham_5.jpg",
+       "url": "https://pbs.twimg.com/media/HY4DEDiXkAENHiN.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_6.jpg",
+       "url": "https://pbs.twimg.com/media/HY4DEDjWoAAcqou.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_7.jpg",
+       "url": "https://pbs.twimg.com/media/HY4DEECWwAAjv0m.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_8.jpg",
+       "url": "https://pbs.twimg.com/media/HY4DED9W0AE_NMo.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2129644306021413030",
+     "title": "Spurs 1 - 1 Arsenal - Passing Networks",
+     "posted_utc": "2026-12-06T18:29:04.000Z",
+     "images": [
+      {
+       "file": "2026-12-06_tottenham_9.jpg",
+       "url": "https://pbs.twimg.com/media/HY4ENQGWgAE3otF.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_10.jpg",
+       "url": "https://pbs.twimg.com/media/HY4ENP0XEAES81S.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_11.jpg",
+       "url": "https://pbs.twimg.com/media/HY4ENQIWcAA-KWO.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_12.jpg",
+       "url": "https://pbs.twimg.com/media/HY4ENP9WQAEz-sQ.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2129645563490508801",
+     "title": "Arsenal - Attacking Contribution | Spurs 1 - 1 Arsenal",
+     "posted_utc": "2026-12-06T18:34:03.000Z",
+     "images": [
+      {
+       "file": "2026-12-06_tottenham_13.jpg",
+       "url": "https://pbs.twimg.com/media/HY4FWdoW0AAa24e.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_14.jpg",
+       "url": "https://pbs.twimg.com/media/HY4FWeTWMAAc9JW.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_15.jpg",
+       "url": "https://pbs.twimg.com/media/HY4FWdYXEAA-uQB.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_16.jpg",
+       "url": "https://pbs.twimg.com/media/HY4FWeYWoAA5J1K.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2129648076943974474",
+     "title": "Spurs 1 - 1 Arsenal - Shot Maps",
+     "posted_utc": "2026-12-06T18:44:03.000Z",
+     "images": [
+      {
+       "file": "2026-12-06_tottenham_17.jpg",
+       "url": "https://pbs.twimg.com/media/HY4Hor3W4AArRh7.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_18.jpg",
+       "url": "https://pbs.twimg.com/media/HY4HorUXkAA1pBQ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_19.jpg",
+       "url": "https://pbs.twimg.com/media/HY4HorHXcAAHuWk.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_20.jpg",
+       "url": "https://pbs.twimg.com/media/HY4HoruWkAAHeaS.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2129650592272294399",
+     "title": "Spurs 1 - 1 Arsenal - Deserve to Win Meter",
+     "posted_utc": "2026-12-06T18:54:02.000Z",
+     "images": [
+      {
+       "file": "2026-12-06_tottenham_21.jpg",
+       "url": "https://pbs.twimg.com/media/HY4J7JkXQAAOFhv.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2129653191385960835",
+     "title": "Arsenal's Ground and Air Duels - Spurs (1 - 1) Arsenal",
+     "posted_utc": "2026-12-06T19:04:22.000Z",
+     "images": [
+      {
+       "file": "2026-12-06_tottenham_22.jpg",
+       "url": "https://pbs.twimg.com/media/HY4MSgCW0AAbgBb.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-06_tottenham_23.jpg",
+       "url": "https://pbs.twimg.com/media/HY4MSf0WcAABGfY.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-12-06_tottenham.md",
+   "highlights": "https://www.youtube.com/watch?v=PTyeUoG4fNA"
+  },
+  {
    "date": "2026-12-02",
    "competition": "Premier League",
    "team": "Men",
