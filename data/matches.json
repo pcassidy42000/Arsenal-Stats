@@ -5,6 +5,241 @@
  "note": "Team stats transcribed from the Full Time card where available; null = not transcribed.",
  "matches": [
   {
+   "date": "2026-12-09",
+   "competition": "Champions League",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "opponent": "Real Madrid",
+   "venue": "H",
+   "score": "2-4",
+   "xg": "1.1-2.3",
+   "image_count": 25,
+   "team_stats": {
+    "Goals": [
+     "2",
+     "4"
+    ],
+    "Expected Goals": [
+     "1.1",
+     "2.3"
+    ],
+    "Shots": [
+     "17",
+     "11"
+    ],
+    "Shots On Target (PSxG)": [
+     "3 (1.4)",
+     "6 (3.3)"
+    ],
+    "Open Play Shots": [
+     "12",
+     "9"
+    ],
+    "Possession": [
+     "50.0%",
+     "50.0%"
+    ],
+    "Passes (Completed)": [
+     "514 (444)",
+     "513 (446)"
+    ],
+    "Field Tilt": [
+     "73.1%",
+     "26.9%"
+    ],
+    "Final Third Entries": [
+     "67",
+     "43"
+    ],
+    "xT Created": [
+     "2.8",
+     "1.7"
+    ],
+    "Progressive Passes": [
+     "38",
+     "20"
+    ],
+    "Dribbles (Successful)": [
+     "8 (2)",
+     "15 (10)"
+    ],
+    "Tackles (Successful)": [
+     "38 (12)",
+     "28 (14)"
+    ],
+    "Interceptions": [
+     "9",
+     "11"
+    ],
+    "Clearances": [
+     "8",
+     "26"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2130783362851741758",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2130783362851741758",
+     "title": "Arsenal 2 - 4 Real Madrid | Full Time | 1.1 - 2.3 xG",
+     "posted_utc": "2026-12-09T21:55:16.000Z",
+     "images": [
+      {
+       "file": "2026-12-09_real-madrid_1.jpg",
+       "url": "https://pbs.twimg.com/media/HZIQLB5XAAA7CQ7.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_2.jpg",
+       "url": "https://pbs.twimg.com/media/HZIQLBZWQAExOWG.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_3.jpg",
+       "url": "https://pbs.twimg.com/media/HZIQLB1W4AAZS6R.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_4.jpg",
+       "url": "https://pbs.twimg.com/media/HZIQLBOXoAEuApS.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2130783931196678538",
+     "title": "Arsenal 2 (1.1)-(2.3) 4 Real Madrid",
+     "posted_utc": "2026-12-09T21:57:31.000Z",
+     "images": [
+      {
+       "file": "2026-12-09_real-madrid_5.jpg",
+       "url": "https://pbs.twimg.com/media/HZIQsKqXkAASNqP.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_6.jpg",
+       "url": "https://pbs.twimg.com/media/HZIQsLiWIAAdBPS.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_7.jpg",
+       "url": "https://pbs.twimg.com/media/HZIQsLgX0AARwAw.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_8.jpg",
+       "url": "https://pbs.twimg.com/media/HZIQsKkWkAAPUx2.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2130785490760618449",
+     "title": "Arsenal 2 - 4 Real Madrid - Passing Networks",
+     "posted_utc": "2026-12-09T22:03:43.000Z",
+     "images": [
+      {
+       "file": "2026-12-09_real-madrid_9.jpg",
+       "url": "https://pbs.twimg.com/media/HZISG7eWAAEbFa9.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_10.jpg",
+       "url": "https://pbs.twimg.com/media/HZISG7SXUAAK6kd.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_11.jpg",
+       "url": "https://pbs.twimg.com/media/HZISG7ZWAAALFU-.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_12.jpg",
+       "url": "https://pbs.twimg.com/media/HZISG7ZXAAAcouN.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2130786448034898283",
+     "title": "Arsenal - Attacking Contribution | Arsenal 2 - 4 Real Madrid",
+     "posted_utc": "2026-12-09T22:07:31.000Z",
+     "images": [
+      {
+       "file": "2026-12-09_real-madrid_13.jpg",
+       "url": "https://pbs.twimg.com/media/HZIS-qXXwAANK1K.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_14.jpg",
+       "url": "https://pbs.twimg.com/media/HZIS-qDXkAAcxHQ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_15.jpg",
+       "url": "https://pbs.twimg.com/media/HZIS-qHWwAAokEx.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_16.jpg",
+       "url": "https://pbs.twimg.com/media/HZIS-qOXIAAIc2h.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2130788966257295615",
+     "title": "Arsenal 2 - 4 Real Madrid - Shot Maps",
+     "posted_utc": "2026-12-09T22:17:32.000Z",
+     "images": [
+      {
+       "file": "2026-12-09_real-madrid_17.jpg",
+       "url": "https://pbs.twimg.com/media/HZIVRM-WwAAQx0-.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_18.jpg",
+       "url": "https://pbs.twimg.com/media/HZIVRNDXQAEVB_K.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_19.jpg",
+       "url": "https://pbs.twimg.com/media/HZIVRMWXEAAfZWG.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_20.jpg",
+       "url": "https://pbs.twimg.com/media/HZIVRMQWcAAdi06.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2130791481686270023",
+     "title": "Arsenal 2 - 4 Real Madrid - Deserve to Win Meter",
+     "posted_utc": "2026-12-09T22:27:32.000Z",
+     "images": [
+      {
+       "file": "2026-12-09_real-madrid_21.jpg",
+       "url": "https://pbs.twimg.com/media/HZIXjpIX0AAlxDV.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2130793997501137101",
+     "title": "Arsenal's Ground and Air Duels - Arsenal (2 - 4) Real Madrid",
+     "posted_utc": "2026-12-09T22:37:31.000Z",
+     "images": [
+      {
+       "file": "2026-12-09_real-madrid_22.jpg",
+       "url": "https://pbs.twimg.com/media/HZIZ2ItXYAAg1QO.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_23.jpg",
+       "url": "https://pbs.twimg.com/media/HZIZ2I0WsAAoPZL.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2130829275712336059",
+     "title": "Box and Shooting zone touches for Arsenal vs Madrid",
+     "posted_utc": "2026-12-10T00:57:42.000Z",
+     "images": [
+      {
+       "file": "2026-12-09_real-madrid_24.jpg",
+       "url": "https://pbs.twimg.com/media/HZI57vbWwAAuXGs.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-09_real-madrid_25.jpg",
+       "url": "https://pbs.twimg.com/media/HZI57vRXIAAY0N5.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-12-09_real-madrid.md",
+   "highlights": "https://www.youtube.com/watch?v=R95z2055nuA"
+  },
+  {
    "date": "2026-12-06",
    "competition": "Premier League",
    "team": "Men",
