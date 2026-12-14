@@ -5,6 +5,226 @@
  "note": "Team stats transcribed from the Full Time card where available; null = not transcribed.",
  "matches": [
   {
+   "date": "2026-12-13",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Bournemouth",
+   "opponent": "Bournemouth",
+   "venue": "H",
+   "score": "4-1",
+   "xg": "3.6-1.3",
+   "image_count": 23,
+   "team_stats": {
+    "Goals": [
+     "4",
+     "1"
+    ],
+    "Expected Goals": [
+     "3.6",
+     "1.3"
+    ],
+    "Shots": [
+     "13",
+     "18"
+    ],
+    "Shots On Target (PSxG)": [
+     "8 (3.9)",
+     "3 (1.3)"
+    ],
+    "Open Play Shots": [
+     "7",
+     "10"
+    ],
+    "Possession": [
+     "54.0%",
+     "46.0%"
+    ],
+    "Passes (Completed)": [
+     "514 (429)",
+     "438 (371)"
+    ],
+    "Field Tilt": [
+     "58.4%",
+     "41.6%"
+    ],
+    "Final Third Entries": [
+     "56",
+     "53"
+    ],
+    "xT Created": [
+     "2.1",
+     "1.7"
+    ],
+    "Progressive Passes": [
+     "35",
+     "21"
+    ],
+    "Dribbles (Successful)": [
+     "18 (9)",
+     "16 (7)"
+    ],
+    "Tackles (Successful)": [
+     "36 (15)",
+     "51 (19)"
+    ],
+    "Interceptions": [
+     "7",
+     "10"
+    ],
+    "Clearances": [
+     "12",
+     "37"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2132141900266098937",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2132141900266098937",
+     "title": "Arsenal 4 - 1 Bournemouth | Full Time | 3.6 - 1.3 xG",
+     "posted_utc": "2026-12-13T15:53:36.000Z",
+     "images": [
+      {
+       "file": "2026-12-13_bournemouth_1.jpg",
+       "url": "https://pbs.twimg.com/media/HZbjwXCXIAAUcUa.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_2.jpg",
+       "url": "https://pbs.twimg.com/media/HZbjwWhW0AEYXZt.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_3.jpg",
+       "url": "https://pbs.twimg.com/media/HZbjwWwW0AAN5r1.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_4.jpg",
+       "url": "https://pbs.twimg.com/media/HZbjwW5WgAAtUp1.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2132142445475291389",
+     "title": "Arsenal 4 (3.6)-(1.3) 1 Bournemouth",
+     "posted_utc": "2026-12-13T15:55:46.000Z",
+     "images": [
+      {
+       "file": "2026-12-13_bournemouth_5.jpg",
+       "url": "https://pbs.twimg.com/media/HZbkQHoWMAAaoGu.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_6.jpg",
+       "url": "https://pbs.twimg.com/media/HZbkQHjXAAAJ6dJ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_7.jpg",
+       "url": "https://pbs.twimg.com/media/HZbkQHxXwAAXxu4.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_8.jpg",
+       "url": "https://pbs.twimg.com/media/HZbkQImXoAAoy_1.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2132144910757175333",
+     "title": "Arsenal 4 - 1 Bournemouth - Passing Networks",
+     "posted_utc": "2026-12-13T16:05:34.000Z",
+     "images": [
+      {
+       "file": "2026-12-13_bournemouth_9.jpg",
+       "url": "https://pbs.twimg.com/media/HZbmflmXEAAzUVJ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_10.jpg",
+       "url": "https://pbs.twimg.com/media/HZbmfluXEAA_sr4.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_11.jpg",
+       "url": "https://pbs.twimg.com/media/HZbmfl8WkAArbuU.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_12.jpg",
+       "url": "https://pbs.twimg.com/media/HZbmfllWsAA39NA.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2132145011865113011",
+     "title": "Arsenal - Attacking Contribution | Arsenal 4 - 1 Bournemouth",
+     "posted_utc": "2026-12-13T16:05:58.000Z",
+     "images": [
+      {
+       "file": "2026-12-13_bournemouth_13.jpg",
+       "url": "https://pbs.twimg.com/media/HZbmlioWMAAR4eS.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_14.jpg",
+       "url": "https://pbs.twimg.com/media/HZbmli4X0AAu3Lo.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_15.jpg",
+       "url": "https://pbs.twimg.com/media/HZbmlirWoAAb5Nh.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_16.jpg",
+       "url": "https://pbs.twimg.com/media/HZbmli4XkAA655n.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2132147480967925902",
+     "title": "Arsenal 4 - 1 Bournemouth - Shot Maps",
+     "posted_utc": "2026-12-13T16:15:47.000Z",
+     "images": [
+      {
+       "file": "2026-12-13_bournemouth_17.jpg",
+       "url": "https://pbs.twimg.com/media/HZbo1MiWYAARPfc.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_18.jpg",
+       "url": "https://pbs.twimg.com/media/HZbo1MjWMAAJ45w.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_19.jpg",
+       "url": "https://pbs.twimg.com/media/HZbo1MLXQAAo5Wr.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_20.jpg",
+       "url": "https://pbs.twimg.com/media/HZbo1MJWcAEG_4k.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2132149995805565182",
+     "title": "Arsenal 4 - 1 Bournemouth - Deserve to Win Meter",
+     "posted_utc": "2026-12-13T16:25:47.000Z",
+     "images": [
+      {
+       "file": "2026-12-13_bournemouth_21.jpg",
+       "url": "https://pbs.twimg.com/media/HZbrHl2XMAAl-nH.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2132152510605389850",
+     "title": "Arsenal's Ground and Air Duels - Arsenal (4 - 1) Bournemouth",
+     "posted_utc": "2026-12-13T16:35:46.000Z",
+     "images": [
+      {
+       "file": "2026-12-13_bournemouth_22.jpg",
+       "url": "https://pbs.twimg.com/media/HZbtaC7WQAANDKi.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-13_bournemouth_23.jpg",
+       "url": "https://pbs.twimg.com/media/HZbtaDDXwAAtvfI.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-12-13_bournemouth.md",
+   "highlights": "https://www.youtube.com/watch?v=vO_fIG1B838"
+  },
+  {
    "date": "2026-12-09",
    "competition": "Champions League",
    "team": "Men",
