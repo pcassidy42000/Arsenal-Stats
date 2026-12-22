@@ -5,6 +5,203 @@
  "note": "Team stats transcribed from the Full Time card where available; null = not transcribed.",
  "matches": [
   {
+   "date": "2026-12-20",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Man Utd",
+   "opponent": "Man Utd",
+   "venue": "H",
+   "score": "3-2",
+   "xg": "1.2-2.4",
+   "image_count": 19,
+   "team_stats": {
+    "Goals": [
+     "3",
+     "2"
+    ],
+    "Expected Goals": [
+     "1.2",
+     "2.4"
+    ],
+    "Shots": [
+     "11",
+     "16"
+    ],
+    "Shots On Target (PSxG)": [
+     "6 (2.5)",
+     "6 (2.0)"
+    ],
+    "Open Play Shots": [
+     "8",
+     "12"
+    ],
+    "Possession": [
+     "48.6%",
+     "51.4%"
+    ],
+    "Passes (Completed)": [
+     "503 (414)",
+     "533 (441)"
+    ],
+    "Field Tilt": [
+     "46.7%",
+     "53.3%"
+    ],
+    "Final Third Entries": [
+     "41",
+     "57"
+    ],
+    "xT Created": [
+     "1.8",
+     "2.1"
+    ],
+    "Progressive Passes": [
+     "22",
+     "32"
+    ],
+    "Dribbles (Successful)": [
+     "11 (3)",
+     "16 (8)"
+    ],
+    "Tackles (Successful)": [
+     "39 (10)",
+     "39 (12)"
+    ],
+    "Interceptions": [
+     "8",
+     "3"
+    ],
+    "Clearances": [
+     "18",
+     "19"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2134845254402503163",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2134845254402503163",
+     "title": "Arsenal 3 (1.2)-(2.4) 2 Man Utd",
+     "posted_utc": "2026-12-21T02:55:46.000Z",
+     "images": [
+      {
+       "file": "2026-12-20_man-utd_1.jpg",
+       "url": "https://pbs.twimg.com/media/HaB-cUqWwAA8Sf4.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_2.jpg",
+       "url": "https://pbs.twimg.com/media/HaB-cUkXgAEkSUN.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_3.jpg",
+       "url": "https://pbs.twimg.com/media/HaB-cUwWcAEgs5l.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_4.jpg",
+       "url": "https://pbs.twimg.com/media/HaB-cU1WAAA_Ky2.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2134847004199076305",
+     "title": "Arsenal 3 - 2 Man Utd - Passing Networks",
+     "posted_utc": "2026-12-21T03:02:43.000Z",
+     "images": [
+      {
+       "file": "2026-12-20_man-utd_5.jpg",
+       "url": "https://pbs.twimg.com/media/HaCACJPWMAAghBr.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_6.jpg",
+       "url": "https://pbs.twimg.com/media/HaCACI_WQAAbZ77.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_7.jpg",
+       "url": "https://pbs.twimg.com/media/HaCACI5W8AAUEyW.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_8.jpg",
+       "url": "https://pbs.twimg.com/media/HaCACJUXoAE_AgH.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2134847771253375223",
+     "title": "Arsenal - Attacking Contribution | Arsenal 3 - 2 Man Utd",
+     "posted_utc": "2026-12-21T03:05:46.000Z",
+     "images": [
+      {
+       "file": "2026-12-20_man-utd_9.jpg",
+       "url": "https://pbs.twimg.com/media/HaCAuzUWoAA543K.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_10.jpg",
+       "url": "https://pbs.twimg.com/media/HaCAuzVW0AAL845.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_11.jpg",
+       "url": "https://pbs.twimg.com/media/HaCAuzRWEAAyXsJ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_12.jpg",
+       "url": "https://pbs.twimg.com/media/HaCAuzGWMAAkinR.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2134850289144299862",
+     "title": "Arsenal 3 - 2 Man Utd - Shot Maps",
+     "posted_utc": "2026-12-21T03:15:47.000Z",
+     "images": [
+      {
+       "file": "2026-12-20_man-utd_13.jpg",
+       "url": "https://pbs.twimg.com/media/HaCDBVhXMAAIgO1.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_14.jpg",
+       "url": "https://pbs.twimg.com/media/HaCDBVfXIAAMecD.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_15.jpg",
+       "url": "https://pbs.twimg.com/media/HaCDBVhX0AEnbsP.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_16.jpg",
+       "url": "https://pbs.twimg.com/media/HaCDBViWYAAwCTh.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2134852804669825027",
+     "title": "Arsenal 3 - 2 Man Utd - Deserve to Win Meter",
+     "posted_utc": "2026-12-21T03:25:46.000Z",
+     "images": [
+      {
+       "file": "2026-12-20_man-utd_17.jpg",
+       "url": "https://pbs.twimg.com/media/HaCFTy6XcAAVkut.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2134855320291701039",
+     "title": "Arsenal's Ground and Air Duels - Arsenal (3 - 2) Man Utd",
+     "posted_utc": "2026-12-21T03:35:46.000Z",
+     "images": [
+      {
+       "file": "2026-12-20_man-utd_18.jpg",
+       "url": "https://pbs.twimg.com/media/HaCHmRFXQAAFs1B.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-20_man-utd_19.jpg",
+       "url": "https://pbs.twimg.com/media/HaCHmQ6XYAAMOtj.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-12-20_man-utd.md",
+   "highlights": "https://www.youtube.com/watch?v=PJHaO9_7s6s"
+  },
+  {
    "date": "2026-12-13",
    "competition": "Premier League",
    "team": "Men",
