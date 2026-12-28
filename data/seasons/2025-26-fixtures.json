@@ -1,0 +1,746 @@
+{
+  "season": "2025-26",
+  "team": "Men",
+  "scope": "Competitive first-team matches in the Premier League, Champions League, FA Cup and League Cup. Friendlies, pre-season tours, the Emirates Cup and women's matches are excluded. Arsenal did not play the Community Shield in 2025-26.",
+  "verified": "2026-12-28",
+  "sources": [
+    {
+      "name": "FBref",
+      "url": "https://fbref.com/en/squads/18bb7c10/2025-2026/matchlogs/all_comps/schedule/Arsenal-Scores-and-Fixtures-All-Competitions"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Arsenal_F.C._season"
+    },
+    {
+      "name": "11v11",
+      "url": "https://www.11v11.com/teams/arsenal/tab/matches/season/2026/"
+    }
+  ],
+  "summary": {
+    "total": 63,
+    "premier_league": 38,
+    "champions_league": 15,
+    "fa_cup": 4,
+    "league_cup": 6,
+    "done": 28,
+    "todo": 35
+  },
+  "discrepancies": [
+    {
+      "topic": "Chelsea 1-0 Arsenal on 1 April 2026",
+      "detail": "This was Arsenal Women in the UEFA Women's Champions League quarter-final second leg, not a men's match. FBref, Wikipedia and 11v11 list no Arsenal men's match on 1 April 2026. The men's Chelsea league match was Arsenal 2-1 Chelsea on 1 March 2026."
+    },
+    {
+      "topic": "Arsenal 0-2 Brighton on 5 April 2026",
+      "detail": "This was Arsenal Women in the Women's FA Cup quarter-final, not a men's match. FBref, Wikipedia and 11v11 list no Arsenal men's match on 5 April 2026. The men's Brighton league match was Brighton 0-1 Arsenal on 4 March 2026."
+    },
+    {
+      "topic": "23 December 2025 League Cup quarter-final attendance",
+      "detail": "Wikipedia lists 59,497 at the Emirates Stadium. FBref lists 51,301. The date, opponents, 1-1 score and 8-7 penalty win agree across FBref, Wikipedia and 11v11."
+    },
+    {
+      "topic": "Opponent naming",
+      "detail": "Sources use different club names for the same fixtures, including Olympiacos/Olympiakos, Kairat/FC Kairat/FC Kairat Almaty, Inter/Inter Milan/Internazionale, Sporting CP/Sporting Clube Portugal, and Paris Saint-Germain/Paris SG/Paris St Germain. Dates, venues and scores agree."
+    },
+    {
+      "topic": "Penalty and extra-time notation",
+      "detail": "FBref stores shoot-outs as 1 (8)-1 (7) and 1 (3)-1 (4). Wikipedia stores 1-1 (8-7 p) and 1-1 (a.e.t.) (4-3 p). 11v11 stores 1-1 (8-7) and 1-1 (4-3). The underlying results agree: Arsenal beat Crystal Palace 8-7 on penalties after 1-1, and PSG beat Arsenal 4-3 on penalties after 1-1."
+    }
+  ],
+  "matches": [
+    {
+      "date": "2025-08-17",
+      "competition": "Premier League",
+      "round": "Matchweek 1",
+      "opponent": "Man Utd",
+      "venue": "A",
+      "home": "Man Utd",
+      "away": "Arsenal",
+      "score": "0-1",
+      "status": "todo"
+    },
+    {
+      "date": "2025-08-23",
+      "competition": "Premier League",
+      "round": "Matchweek 2",
+      "opponent": "Leeds",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Leeds",
+      "score": "5-0",
+      "status": "todo"
+    },
+    {
+      "date": "2025-08-31",
+      "competition": "Premier League",
+      "round": "Matchweek 3",
+      "opponent": "Liverpool",
+      "venue": "A",
+      "home": "Liverpool",
+      "away": "Arsenal",
+      "score": "1-0",
+      "status": "todo"
+    },
+    {
+      "date": "2025-09-13",
+      "competition": "Premier League",
+      "round": "Matchweek 4",
+      "opponent": "Forest",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Forest",
+      "score": "3-0",
+      "status": "todo"
+    },
+    {
+      "date": "2025-09-16",
+      "competition": "Champions League",
+      "round": "League phase",
+      "opponent": "Athletic",
+      "venue": "A",
+      "home": "Athletic",
+      "away": "Arsenal",
+      "score": "0-2",
+      "status": "todo"
+    },
+    {
+      "date": "2025-09-21",
+      "competition": "Premier League",
+      "round": "Matchweek 5",
+      "opponent": "Man City",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Man City",
+      "score": "1-1",
+      "status": "todo"
+    },
+    {
+      "date": "2025-09-24",
+      "competition": "League Cup",
+      "round": "Third round",
+      "opponent": "Port Vale",
+      "venue": "A",
+      "home": "Port Vale",
+      "away": "Arsenal",
+      "score": "0-2",
+      "status": "todo"
+    },
+    {
+      "date": "2025-09-28",
+      "competition": "Premier League",
+      "round": "Matchweek 6",
+      "opponent": "Newcastle",
+      "venue": "A",
+      "home": "Newcastle",
+      "away": "Arsenal",
+      "score": "1-2",
+      "status": "todo"
+    },
+    {
+      "date": "2025-10-01",
+      "competition": "Champions League",
+      "round": "League phase",
+      "opponent": "Olympiacos",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Olympiacos",
+      "score": "2-0",
+      "status": "todo"
+    },
+    {
+      "date": "2025-10-04",
+      "competition": "Premier League",
+      "round": "Matchweek 7",
+      "opponent": "West Ham",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "West Ham",
+      "score": "2-0",
+      "status": "todo"
+    },
+    {
+      "date": "2025-10-18",
+      "competition": "Premier League",
+      "round": "Matchweek 8",
+      "opponent": "Fulham",
+      "venue": "A",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "score": "0-1",
+      "status": "todo"
+    },
+    {
+      "date": "2025-10-21",
+      "competition": "Champions League",
+      "round": "League phase",
+      "opponent": "Atletico",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Atletico",
+      "score": "4-0",
+      "status": "todo"
+    },
+    {
+      "date": "2025-10-26",
+      "competition": "Premier League",
+      "round": "Matchweek 9",
+      "opponent": "Palace",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Palace",
+      "score": "1-0",
+      "status": "todo"
+    },
+    {
+      "date": "2025-10-29",
+      "competition": "League Cup",
+      "round": "Fourth round",
+      "opponent": "Brighton",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Brighton",
+      "score": "2-0",
+      "status": "todo"
+    },
+    {
+      "date": "2025-11-01",
+      "competition": "Premier League",
+      "round": "Matchweek 10",
+      "opponent": "Burnley",
+      "venue": "A",
+      "home": "Burnley",
+      "away": "Arsenal",
+      "score": "0-2",
+      "status": "todo"
+    },
+    {
+      "date": "2025-11-04",
+      "competition": "Champions League",
+      "round": "League phase",
+      "opponent": "Slavia",
+      "venue": "A",
+      "home": "Slavia",
+      "away": "Arsenal",
+      "score": "0-3",
+      "status": "todo"
+    },
+    {
+      "date": "2025-11-08",
+      "competition": "Premier League",
+      "round": "Matchweek 11",
+      "opponent": "Sunderland",
+      "venue": "A",
+      "home": "Sunderland",
+      "away": "Arsenal",
+      "score": "2-2",
+      "status": "todo"
+    },
+    {
+      "date": "2025-11-23",
+      "competition": "Premier League",
+      "round": "Matchweek 12",
+      "opponent": "Tottenham",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Tottenham",
+      "score": "4-1",
+      "status": "todo"
+    },
+    {
+      "date": "2025-11-26",
+      "competition": "Champions League",
+      "round": "League phase",
+      "opponent": "Bayern",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Bayern",
+      "score": "3-1",
+      "status": "todo"
+    },
+    {
+      "date": "2025-11-30",
+      "competition": "Premier League",
+      "round": "Matchweek 13",
+      "opponent": "Chelsea",
+      "venue": "A",
+      "home": "Chelsea",
+      "away": "Arsenal",
+      "score": "1-1",
+      "status": "todo"
+    },
+    {
+      "date": "2025-12-03",
+      "competition": "Premier League",
+      "round": "Matchweek 14",
+      "opponent": "Brentford",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Brentford",
+      "score": "2-0",
+      "status": "todo"
+    },
+    {
+      "date": "2025-12-06",
+      "competition": "Premier League",
+      "round": "Matchweek 15",
+      "opponent": "Villa",
+      "venue": "A",
+      "home": "Villa",
+      "away": "Arsenal",
+      "score": "2-1",
+      "status": "todo"
+    },
+    {
+      "date": "2025-12-10",
+      "competition": "Champions League",
+      "round": "League phase",
+      "opponent": "Brugge",
+      "venue": "A",
+      "home": "Brugge",
+      "away": "Arsenal",
+      "score": "0-3",
+      "status": "todo"
+    },
+    {
+      "date": "2025-12-13",
+      "competition": "Premier League",
+      "round": "Matchweek 16",
+      "opponent": "Wolves",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Wolves",
+      "score": "2-1",
+      "status": "todo"
+    },
+    {
+      "date": "2025-12-20",
+      "competition": "Premier League",
+      "round": "Matchweek 17",
+      "opponent": "Everton",
+      "venue": "A",
+      "home": "Everton",
+      "away": "Arsenal",
+      "score": "0-1",
+      "status": "todo"
+    },
+    {
+      "date": "2025-12-23",
+      "competition": "League Cup",
+      "round": "Quarter-finals",
+      "opponent": "Palace",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Palace",
+      "score": "1-1 (8-7 pens)",
+      "status": "todo"
+    },
+    {
+      "date": "2025-12-27",
+      "competition": "Premier League",
+      "round": "Matchweek 18",
+      "opponent": "Brighton",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Brighton",
+      "score": "2-1",
+      "status": "todo"
+    },
+    {
+      "date": "2025-12-30",
+      "competition": "Premier League",
+      "round": "Matchweek 19",
+      "opponent": "Villa",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Villa",
+      "score": "4-1",
+      "status": "todo"
+    },
+    {
+      "date": "2026-01-03",
+      "competition": "Premier League",
+      "round": "Matchweek 20",
+      "opponent": "Bournemouth",
+      "venue": "A",
+      "home": "Bournemouth",
+      "away": "Arsenal",
+      "score": "2-3",
+      "status": "todo"
+    },
+    {
+      "date": "2026-01-08",
+      "competition": "Premier League",
+      "round": "Matchweek 21",
+      "opponent": "Liverpool",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Liverpool",
+      "score": "0-0",
+      "status": "todo"
+    },
+    {
+      "date": "2026-01-11",
+      "competition": "FA Cup",
+      "round": "Third round",
+      "opponent": "Portsmouth",
+      "venue": "A",
+      "home": "Portsmouth",
+      "away": "Arsenal",
+      "score": "1-4",
+      "status": "todo"
+    },
+    {
+      "date": "2026-01-14",
+      "competition": "League Cup",
+      "round": "Semi-final first leg",
+      "opponent": "Chelsea",
+      "venue": "A",
+      "home": "Chelsea",
+      "away": "Arsenal",
+      "score": "2-3",
+      "status": "todo"
+    },
+    {
+      "date": "2026-01-17",
+      "competition": "Premier League",
+      "round": "Matchweek 22",
+      "opponent": "Forest",
+      "venue": "A",
+      "home": "Forest",
+      "away": "Arsenal",
+      "score": "0-0",
+      "status": "todo"
+    },
+    {
+      "date": "2026-01-20",
+      "competition": "Champions League",
+      "round": "League phase",
+      "opponent": "Inter",
+      "venue": "A",
+      "home": "Inter",
+      "away": "Arsenal",
+      "score": "1-3",
+      "status": "todo"
+    },
+    {
+      "date": "2026-01-25",
+      "competition": "Premier League",
+      "round": "Matchweek 23",
+      "opponent": "Man Utd",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Man Utd",
+      "score": "2-3",
+      "status": "todo"
+    },
+    {
+      "date": "2026-01-28",
+      "competition": "Champions League",
+      "round": "League phase",
+      "opponent": "Kairat",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Kairat",
+      "score": "3-2",
+      "status": "done"
+    },
+    {
+      "date": "2026-01-31",
+      "competition": "Premier League",
+      "round": "Matchweek 24",
+      "opponent": "Leeds",
+      "venue": "A",
+      "home": "Leeds",
+      "away": "Arsenal",
+      "score": "0-4",
+      "status": "done"
+    },
+    {
+      "date": "2026-02-03",
+      "competition": "League Cup",
+      "round": "Semi-final second leg",
+      "opponent": "Chelsea",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Chelsea",
+      "score": "1-0",
+      "status": "done"
+    },
+    {
+      "date": "2026-02-07",
+      "competition": "Premier League",
+      "round": "Matchweek 25",
+      "opponent": "Sunderland",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Sunderland",
+      "score": "3-0",
+      "status": "done"
+    },
+    {
+      "date": "2026-02-12",
+      "competition": "Premier League",
+      "round": "Matchweek 26",
+      "opponent": "Brentford",
+      "venue": "A",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "score": "1-1",
+      "status": "done"
+    },
+    {
+      "date": "2026-02-15",
+      "competition": "FA Cup",
+      "round": "Fourth round",
+      "opponent": "Wigan",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Wigan",
+      "score": "4-0",
+      "status": "done"
+    },
+    {
+      "date": "2026-02-18",
+      "competition": "Premier League",
+      "round": "Matchweek 31",
+      "opponent": "Wolves",
+      "venue": "A",
+      "home": "Wolves",
+      "away": "Arsenal",
+      "score": "2-2",
+      "status": "done"
+    },
+    {
+      "date": "2026-02-22",
+      "competition": "Premier League",
+      "round": "Matchweek 27",
+      "opponent": "Tottenham",
+      "venue": "A",
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "score": "1-4",
+      "status": "done"
+    },
+    {
+      "date": "2026-03-01",
+      "competition": "Premier League",
+      "round": "Matchweek 28",
+      "opponent": "Chelsea",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Chelsea",
+      "score": "2-1",
+      "status": "done"
+    },
+    {
+      "date": "2026-03-04",
+      "competition": "Premier League",
+      "round": "Matchweek 29",
+      "opponent": "Brighton",
+      "venue": "A",
+      "home": "Brighton",
+      "away": "Arsenal",
+      "score": "0-1",
+      "status": "done"
+    },
+    {
+      "date": "2026-03-07",
+      "competition": "FA Cup",
+      "round": "Fifth round",
+      "opponent": "Mansfield",
+      "venue": "A",
+      "home": "Mansfield",
+      "away": "Arsenal",
+      "score": "1-2",
+      "status": "done"
+    },
+    {
+      "date": "2026-03-11",
+      "competition": "Champions League",
+      "round": "Round of 16 first leg",
+      "opponent": "Leverkusen",
+      "venue": "A",
+      "home": "Leverkusen",
+      "away": "Arsenal",
+      "score": "1-1",
+      "status": "done"
+    },
+    {
+      "date": "2026-03-14",
+      "competition": "Premier League",
+      "round": "Matchweek 30",
+      "opponent": "Everton",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Everton",
+      "score": "2-0",
+      "status": "done"
+    },
+    {
+      "date": "2026-03-17",
+      "competition": "Champions League",
+      "round": "Round of 16 second leg",
+      "opponent": "Leverkusen",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Leverkusen",
+      "score": "2-0",
+      "status": "done"
+    },
+    {
+      "date": "2026-03-22",
+      "competition": "League Cup",
+      "round": "Final",
+      "opponent": "Man City",
+      "venue": "N",
+      "home": "Arsenal",
+      "away": "Man City",
+      "score": "0-2",
+      "status": "done"
+    },
+    {
+      "date": "2026-04-04",
+      "competition": "FA Cup",
+      "round": "Quarter-finals",
+      "opponent": "Southampton",
+      "venue": "A",
+      "home": "Southampton",
+      "away": "Arsenal",
+      "score": "2-1",
+      "status": "done"
+    },
+    {
+      "date": "2026-04-07",
+      "competition": "Champions League",
+      "round": "Quarter-final first leg",
+      "opponent": "Sporting",
+      "venue": "A",
+      "home": "Sporting",
+      "away": "Arsenal",
+      "score": "0-1",
+      "status": "done"
+    },
+    {
+      "date": "2026-04-11",
+      "competition": "Premier League",
+      "round": "Matchweek 32",
+      "opponent": "Bournemouth",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "score": "1-2",
+      "status": "done"
+    },
+    {
+      "date": "2026-04-15",
+      "competition": "Champions League",
+      "round": "Quarter-final second leg",
+      "opponent": "Sporting",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Sporting",
+      "score": "0-0",
+      "status": "done"
+    },
+    {
+      "date": "2026-04-19",
+      "competition": "Premier League",
+      "round": "Matchweek 33",
+      "opponent": "Man City",
+      "venue": "A",
+      "home": "Man City",
+      "away": "Arsenal",
+      "score": "2-1",
+      "status": "done"
+    },
+    {
+      "date": "2026-04-25",
+      "competition": "Premier League",
+      "round": "Matchweek 34",
+      "opponent": "Newcastle",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Newcastle",
+      "score": "1-0",
+      "status": "done"
+    },
+    {
+      "date": "2026-04-29",
+      "competition": "Champions League",
+      "round": "Semi-final first leg",
+      "opponent": "Atletico",
+      "venue": "A",
+      "home": "Atletico",
+      "away": "Arsenal",
+      "score": "1-1",
+      "status": "done"
+    },
+    {
+      "date": "2026-05-02",
+      "competition": "Premier League",
+      "round": "Matchweek 35",
+      "opponent": "Fulham",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Fulham",
+      "score": "3-0",
+      "status": "done"
+    },
+    {
+      "date": "2026-05-05",
+      "competition": "Champions League",
+      "round": "Semi-final second leg",
+      "opponent": "Atletico",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Atletico",
+      "score": "1-0",
+      "status": "done"
+    },
+    {
+      "date": "2026-05-10",
+      "competition": "Premier League",
+      "round": "Matchweek 36",
+      "opponent": "West Ham",
+      "venue": "A",
+      "home": "West Ham",
+      "away": "Arsenal",
+      "score": "0-1",
+      "status": "done"
+    },
+    {
+      "date": "2026-05-18",
+      "competition": "Premier League",
+      "round": "Matchweek 37",
+      "opponent": "Burnley",
+      "venue": "H",
+      "home": "Arsenal",
+      "away": "Burnley",
+      "score": "1-0",
+      "status": "done"
+    },
+    {
+      "date": "2026-05-24",
+      "competition": "Premier League",
+      "round": "Matchweek 38",
+      "opponent": "Palace",
+      "venue": "A",
+      "home": "Palace",
+      "away": "Arsenal",
+      "score": "1-2",
+      "status": "done"
+    },
+    {
+      "date": "2026-05-30",
+      "competition": "Champions League",
+      "round": "Final",
+      "opponent": "PSG",
+      "venue": "N",
+      "home": "PSG",
+      "away": "Arsenal",
+      "score": "1-1 (4-3 pens)",
+      "status": "done"
+    }
+  ]
+}
