@@ -15824,11 +15824,216 @@
    "opponent": "Leeds",
    "venue": "H",
    "score": "5-0",
-   "xg": null,
-   "image_count": 0,
-   "team_stats": null,
-   "full_time_post": "",
-   "posts": [],
+   "xg": "2.9-0.1",
+   "image_count": 20,
+   "team_stats": {
+    "Goals": [
+     "5",
+     "0"
+    ],
+    "Expected Goals": [
+     "2.9",
+     "0.1"
+    ],
+    "Shots": [
+     "18",
+     "3"
+    ],
+    "Shots On Target (PSxG)": [
+     "5 (2.6)",
+     "1 (0.0)"
+    ],
+    "Open Play Shots": [
+     "11",
+     "2"
+    ],
+    "Possession": [
+     "68.2%",
+     "31.8%"
+    ],
+    "Passes (Completed)": [
+     "614 (555)",
+     "286 (215)"
+    ],
+    "Field Tilt": [
+     "85.0%",
+     "15.0%"
+    ],
+    "Final Third Entries": [
+     "50",
+     "11"
+    ],
+    "xT Created": [
+     "4.4",
+     "-1.0"
+    ],
+    "Progressive Passes": [
+     "23",
+     "3"
+    ],
+    "Dribbles (Successful)": [
+     "20 (10)",
+     "14 (4)"
+    ],
+    "Tackles (Successful)": [
+     "18 (14)",
+     "25 (15)"
+    ],
+    "Interceptions": [
+     "5",
+     "6"
+    ],
+    "Clearances": [
+     "6",
+     "21"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/1959325484073766917",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/1959325484073766917",
+     "title": "Arsenal 5 (2.9)-(0.1) 0 Leeds   A dominating scoreline on a day that the vibes were perfect. The only downer is the injuries to Odegaard and",
+     "posted_utc": "2025-08-23T18:42:52.000Z",
+     "images": [
+      {
+       "file": "2025-08-23_leeds_1.jpg",
+       "url": "https://pbs.twimg.com/media/GzDsJObXgAADuk0.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-23_leeds_2.jpg",
+       "url": "https://pbs.twimg.com/media/GzDsJQCWcAA6wCD.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-23_leeds_3.jpg",
+       "url": "https://pbs.twimg.com/media/GzDsJRVXIAAHSgb.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-23_leeds_4.jpg",
+       "url": "https://pbs.twimg.com/media/GzDsJOqXAAAlvcm.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/1959329990966690224",
+     "title": "Arsenal vs Leeds stats. Pretty comprehensive one here",
+     "posted_utc": "2025-08-23T19:00:47.000Z",
+     "images": [
+      {
+       "file": "2025-08-23_leeds_5.jpg",
+       "url": "https://pbs.twimg.com/media/GzDwPh2XkAEEC1X.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-23_leeds_6.jpg",
+       "url": "https://pbs.twimg.com/media/GzDwPdhW0AAuXKO.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-23_leeds_7.jpg",
+       "url": "https://pbs.twimg.com/media/GzDwPbxWYAAu_6W.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-23_leeds_8.jpg",
+       "url": "https://pbs.twimg.com/media/GzDwPcAXwAAJfu6.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/1959331956698632628",
+     "title": "Leeds had three shots in the opening 20 minutes.  Leeds had ZERO shots in the final 70 minutes.",
+     "posted_utc": "2025-08-23T19:08:35.000Z",
+     "images": [
+      {
+       "file": "2025-08-23_leeds_9.jpg",
+       "url": "https://pbs.twimg.com/media/GzDyB3bXIAAadEu.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/1959332570224542022",
+     "title": "Arsenal vs Leeds Deserve to win-o-meter   This is one that will get you a good looking meter.",
+     "posted_utc": "2025-08-23T19:11:02.000Z",
+     "images": [
+      {
+       "file": "2025-08-23_leeds_10.jpg",
+       "url": "https://pbs.twimg.com/media/GzDylsPXEAEH5Qo.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-23_leeds_11.jpg",
+       "url": "https://pbs.twimg.com/media/GzDylp8XQAAvwAD.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-23_leeds_12.jpg",
+       "url": "https://pbs.twimg.com/media/GzDylq7WUAAlvGY.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/1959334834997747966",
+     "title": "Viktor Gyökeres, Performance - Arsenal vs Leeds   Two goals on the home debut!",
+     "posted_utc": "2025-08-23T19:20:02.000Z",
+     "images": [
+      {
+       "file": "2025-08-23_leeds_13.jpg",
+       "url": "https://pbs.twimg.com/media/GzD0pjZX0AAxXsQ.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/1959337474636849348",
+     "title": "Arsenal Passing Network by Half - Arsenal vs Leeds   Tough one for a passing network with the early subs for Arsenal",
+     "posted_utc": "2025-08-23T19:30:31.000Z",
+     "images": [
+      {
+       "file": "2025-08-23_leeds_14.jpg",
+       "url": "https://pbs.twimg.com/media/GzD3DMbXkAAys-K.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/1959341318938751261",
+     "title": "Arsenal passing tables vs Leeds",
+     "posted_utc": "2025-08-23T19:45:47.000Z",
+     "images": [
+      {
+       "file": "2025-08-23_leeds_15.jpg",
+       "url": "https://pbs.twimg.com/media/GzD6irpXgAA_gzU.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-23_leeds_16.jpg",
+       "url": "https://pbs.twimg.com/media/GzD6is3WoAAbImf.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-23_leeds_17.jpg",
+       "url": "https://pbs.twimg.com/media/GzD6iuHXwAIXSph.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-23_leeds_18.jpg",
+       "url": "https://pbs.twimg.com/media/GzD6ixpW8AE9a8v.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/1959528861873406328",
+     "title": "Arsenal created 11 shots, 0.9 xG, and 2 goals from open play against Leeds",
+     "posted_utc": "2025-08-24T08:11:01.000Z",
+     "images": [
+      {
+       "file": "2025-08-23_leeds_19.jpg",
+       "url": "https://pbs.twimg.com/media/GzGlHZEXoAAdC_y.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/1959926986874180031",
+     "title": "Arsenal vs Leeds United: The Debrief https://www.cannonstats.com/p/arsenal-vs-leeds-united-the-debrief",
+     "posted_utc": "2025-08-25T10:33:02.000Z",
+     "images": [
+      {
+       "file": "2025-08-23_leeds_20.jpg",
+       "url": "https://pbs.twimg.com/media/GzMPNUUXAAAtMat.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
    "report": "2025-08-23_leeds.md",
    "highlights": "https://www.youtube.com/watch?v=4qsThU91p1Y"
   },
@@ -15842,11 +16047,153 @@
    "opponent": "Man Utd",
    "venue": "A",
    "score": "0-1",
-   "xg": null,
-   "image_count": 0,
-   "team_stats": null,
-   "full_time_post": "",
-   "posts": [],
+   "xg": "1.5-1.2",
+   "image_count": 13,
+   "team_stats": {
+    "Goals": [
+     "0",
+     "1"
+    ],
+    "Expected Goals": [
+     "1.5",
+     "1.2"
+    ],
+    "Shots": [
+     "22",
+     "9"
+    ],
+    "Shots On Target (PSxG)": [
+     "7 (0.6)",
+     "3 (1.1)"
+    ],
+    "Open Play Shots": [
+     "15",
+     "5"
+    ],
+    "Possession": [
+     "61.2%",
+     "38.8%"
+    ],
+    "Passes (Completed)": [
+     "496 (404)",
+     "314 (231)"
+    ],
+    "Field Tilt": [
+     "59.9%",
+     "40.1%"
+    ],
+    "Final Third Entries": [
+     "53",
+     "31"
+    ],
+    "xT Created": [
+     "1.5",
+     "1.5"
+    ],
+    "Progressive Passes": [
+     "38",
+     "15"
+    ],
+    "Dribbles (Successful)": [
+     "12 (9)",
+     "23 (7)"
+    ],
+    "Tackles (Successful)": [
+     "29 (22)",
+     "27 (18)"
+    ],
+    "Interceptions": [
+     "6",
+     "5"
+    ],
+    "Clearances": [
+     "21",
+     "27"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/1957133321403547763",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/1957133321403547763",
+     "title": "Manchester United 0 (1.5)-(1.2) 1 Arsenal",
+     "posted_utc": "2025-08-17T17:32:00.000Z",
+     "images": [
+      {
+       "file": "2025-08-17_man-utd_1.jpg",
+       "url": "https://pbs.twimg.com/media/GykiYkdWcAAU_DQ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-17_man-utd_2.jpg",
+       "url": "https://pbs.twimg.com/media/GykiYiyWIAAkCq3.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-17_man-utd_3.jpg",
+       "url": "https://pbs.twimg.com/media/GykiYi_XAAA-qxv.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-17_man-utd_4.jpg",
+       "url": "https://pbs.twimg.com/media/GykiYlYW4AAiXOM.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/1957136358599770223",
+     "title": "Manchester United vs Arsenal Deserve to win-o-meter   Not the dominant start that you would have liked to have seen from Arsenal here.",
+     "posted_utc": "2025-08-17T17:44:04.000Z",
+     "images": [
+      {
+       "file": "2025-08-17_man-utd_5.jpg",
+       "url": "https://pbs.twimg.com/media/GyklJXvXwAE7Ixd.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-17_man-utd_6.jpg",
+       "url": "https://pbs.twimg.com/media/GyklJS_WcAAhiP-.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-17_man-utd_7.jpg",
+       "url": "https://pbs.twimg.com/media/GyklJTMXgAAEqM1.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-17_man-utd_8.jpg",
+       "url": "https://pbs.twimg.com/media/GyklJVaWoAAdqT0.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/1957140412428062770",
+     "title": "Manchester United vs Arsenal Pass Networks",
+     "posted_utc": "2025-08-17T18:00:10.000Z",
+     "images": [
+      {
+       "file": "2025-08-17_man-utd_9.jpg",
+       "url": "https://pbs.twimg.com/media/Gyko091W0AAFrTF.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-17_man-utd_10.jpg",
+       "url": "https://pbs.twimg.com/media/Gyko1AuXAAEsxon.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-17_man-utd_11.jpg",
+       "url": "https://pbs.twimg.com/media/Gyko1BxXkAE6tRt.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-08-17_man-utd_12.jpg",
+       "url": "https://pbs.twimg.com/media/Gyko1HdWsAAh29X.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/1957142892998230064",
+     "title": "Viktor Gyökeres, Performance - Manchester United vs Arsenal   Thoughts on his competitive debut?",
+     "posted_utc": "2025-08-17T18:10:02.000Z",
+     "images": [
+      {
+       "file": "2025-08-17_man-utd_13.jpg",
+       "url": "https://pbs.twimg.com/media/GykrFvMWUAAtDh1.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
    "report": "2025-08-17_man-utd.md",
    "highlights": "https://www.youtube.com/watch?v=ZS-_XPWhVsk"
   }
