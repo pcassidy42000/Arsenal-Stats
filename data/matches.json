@@ -5,6 +5,226 @@
  "note": "Team stats transcribed from the Full Time card where available; null = not transcribed.",
  "matches": [
   {
+   "date": "2026-12-27",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Palace",
+   "away": "Arsenal",
+   "opponent": "Palace",
+   "venue": "A",
+   "score": "1-1",
+   "xg": "0.5-1.5",
+   "image_count": 23,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "1"
+    ],
+    "Expected Goals": [
+     "0.5",
+     "1.5"
+    ],
+    "Shots": [
+     "6",
+     "9"
+    ],
+    "Shots On Target (PSxG)": [
+     "1 (0.8)",
+     "7 (2.1)"
+    ],
+    "Open Play Shots": [
+     "4",
+     "6"
+    ],
+    "Possession": [
+     "33.6%",
+     "66.4%"
+    ],
+    "Passes (Completed)": [
+     "304 (231)",
+     "602 (498)"
+    ],
+    "Field Tilt": [
+     "26.5%",
+     "73.5%"
+    ],
+    "Final Third Entries": [
+     "32",
+     "78"
+    ],
+    "xT Created": [
+     "0.6",
+     "1.9"
+    ],
+    "Progressive Passes": [
+     "7",
+     "38"
+    ],
+    "Dribbles (Successful)": [
+     "16 (7)",
+     "21 (12)"
+    ],
+    "Tackles (Successful)": [
+     "50 (15)",
+     "38 (13)"
+    ],
+    "Interceptions": [
+     "6",
+     "4"
+    ],
+    "Clearances": [
+     "40",
+     "23"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2137291170568925450",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2137291170568925450",
+     "title": "Palace 1 - 1 Arsenal | Full Time | 0.5 - 1.5 xG",
+     "posted_utc": "2026-12-27T20:54:58.000Z",
+     "images": [
+      {
+       "file": "2026-12-27_palace_1.jpg",
+       "url": "https://pbs.twimg.com/media/Haku_WXWcAASJjn.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_2.jpg",
+       "url": "https://pbs.twimg.com/media/Haku_WAXMAAxhWg.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_3.jpg",
+       "url": "https://pbs.twimg.com/media/Haku_WVXcAAS35s.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_4.jpg",
+       "url": "https://pbs.twimg.com/media/Haku_WQWoAAfVVx.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2137291750288867566",
+     "title": "Palace 1 (0.5)-(1.5) 1 Arsenal",
+     "posted_utc": "2026-12-27T20:57:16.000Z",
+     "images": [
+      {
+       "file": "2026-12-27_palace_5.jpg",
+       "url": "https://pbs.twimg.com/media/HakvhIzW0AA5Xhr.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_6.jpg",
+       "url": "https://pbs.twimg.com/media/HakvhJFXAAEVgcP.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_7.jpg",
+       "url": "https://pbs.twimg.com/media/HakvhItWIAAZVzH.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_8.jpg",
+       "url": "https://pbs.twimg.com/media/HakvhI-WEAEE5C-.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2137293401884139802",
+     "title": "Palace 1 - 1 Arsenal - Passing Networks",
+     "posted_utc": "2026-12-27T21:03:50.000Z",
+     "images": [
+      {
+       "file": "2026-12-27_palace_9.jpg",
+       "url": "https://pbs.twimg.com/media/HakxBMXXwAAnB2h.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_10.jpg",
+       "url": "https://pbs.twimg.com/media/HakxBNwXgAEFQa6.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_11.jpg",
+       "url": "https://pbs.twimg.com/media/HakxBOEXoAAlKJu.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_12.jpg",
+       "url": "https://pbs.twimg.com/media/HakxBM8XUAAAcaA.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2137294269933105457",
+     "title": "Arsenal - Attacking Contribution | Palace 1 - 1 Arsenal",
+     "posted_utc": "2026-12-27T21:07:17.000Z",
+     "images": [
+      {
+       "file": "2026-12-27_palace_13.jpg",
+       "url": "https://pbs.twimg.com/media/HakxzwzWoAEwns7.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_14.jpg",
+       "url": "https://pbs.twimg.com/media/HakxzwzXcAAOzuU.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_15.jpg",
+       "url": "https://pbs.twimg.com/media/HakxzwqWIAAG1fR.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_16.jpg",
+       "url": "https://pbs.twimg.com/media/HakxzxFWgAA6r9j.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2137296784166633906",
+     "title": "Palace 1 - 1 Arsenal - Shot Maps",
+     "posted_utc": "2026-12-27T21:17:17.000Z",
+     "images": [
+      {
+       "file": "2026-12-27_palace_17.jpg",
+       "url": "https://pbs.twimg.com/media/Hak0GGpXIAAZP32.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_18.jpg",
+       "url": "https://pbs.twimg.com/media/Hak0GGjXIAAstM0.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_19.jpg",
+       "url": "https://pbs.twimg.com/media/Hak0GG1WEAAiYNC.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_20.jpg",
+       "url": "https://pbs.twimg.com/media/Hak0GG4WgAEa2GB.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2137299300325503417",
+     "title": "Palace 1 - 1 Arsenal - Deserve to Win Meter",
+     "posted_utc": "2026-12-27T21:27:16.000Z",
+     "images": [
+      {
+       "file": "2026-12-27_palace_21.jpg",
+       "url": "https://pbs.twimg.com/media/Hak2Yj_WgAAdZiE.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2137301816010309868",
+     "title": "Arsenal's Ground and Air Duels - Palace (1 - 1) Arsenal",
+     "posted_utc": "2026-12-27T21:37:16.000Z",
+     "images": [
+      {
+       "file": "2026-12-27_palace_22.jpg",
+       "url": "https://pbs.twimg.com/media/Hak4rEjXMAEXgsw.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-27_palace_23.jpg",
+       "url": "https://pbs.twimg.com/media/Hak4rEqXIAEpNQT.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-12-27_palace.md",
+   "highlights": "https://www.youtube.com/watch?v=gyW141g9MkI"
+  },
+  {
    "date": "2026-12-20",
    "competition": "Premier League",
    "team": "Men",
