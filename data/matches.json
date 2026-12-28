@@ -10557,6 +10557,1454 @@
    ],
    "report": "2026-01-28_kairat.md",
    "highlights": "https://www.youtube.com/watch?v=uaGFD-H0SAk"
+  },
+  {
+   "date": "2026-01-25",
+   "season": "2025-26",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Man Utd",
+   "opponent": "Man Utd",
+   "venue": "H",
+   "score": "2-3",
+   "xg": "1.3-0.8",
+   "image_count": 9,
+   "team_stats": {
+    "Goals": [
+     "2",
+     "3"
+    ],
+    "Expected Goals": [
+     "1.3",
+     "0.8"
+    ],
+    "Shots": [
+     "15",
+     "10"
+    ],
+    "Shots On Target (PSxG)": [
+     "4 (0.9)",
+     "3 (1.0)"
+    ],
+    "Open Play Shots": [
+     "9",
+     "9"
+    ],
+    "Possession": [
+     "56.6%",
+     "43.4%"
+    ],
+    "Passes (Completed)": [
+     "474 (381)",
+     "364 (285)"
+    ],
+    "Field Tilt": [
+     "72.5%",
+     "27.5%"
+    ],
+    "Final Third Entries": [
+     "52",
+     "34"
+    ],
+    "xT Created": [
+     "2.0",
+     "1.3"
+    ],
+    "Progressive Passes": [
+     "24",
+     "18"
+    ],
+    "Dribbles (Successful)": [
+     "13 (7)",
+     "5 (3)"
+    ],
+    "Tackles (Successful)": [
+     "14 (11)",
+     "21 (14)"
+    ],
+    "Interceptions": [
+     "11",
+     "6"
+    ],
+    "Clearances": [
+     "20",
+     "25"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2015495592525300047",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2015495592525300047",
+     "title": "Arsenal 2 (1.3)-(0.8) 3 Manchester United",
+     "posted_utc": "2026-01-25T18:42:50.000Z",
+     "images": [
+      {
+       "file": "2026-01-25_man-utd_1.jpg",
+       "url": "https://pbs.twimg.com/media/G_h6jvwWYAASJMk.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-25_man-utd_2.jpg",
+       "url": "https://pbs.twimg.com/media/G_h6jzAWwAAeglE.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-25_man-utd_3.jpg",
+       "url": "https://pbs.twimg.com/media/G_h6j0eWoAATHNx.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-25_man-utd_4.jpg",
+       "url": "https://pbs.twimg.com/media/G_h6jvQWgAIxYvC.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2015692452410122386",
+     "title": "Arsenal's open play final third passing in the second half vs Manchester United",
+     "posted_utc": "2026-01-26T07:45:05.000Z",
+     "images": [
+      {
+       "file": "2026-01-25_man-utd_5.jpg",
+       "url": "https://pbs.twimg.com/media/G_ktmi1WoAAC8AV.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2015736229505970185",
+     "title": "Handball and VAR after Arsenal vs Manchester United",
+     "posted_utc": "2026-01-26T10:39:02.000Z",
+     "images": [
+      {
+       "file": "2026-01-25_man-utd_6.jpg",
+       "url": "https://pbs.twimg.com/media/G_lVawYWYAAK0JO.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-25_man-utd_7.jpg",
+       "url": "https://pbs.twimg.com/media/G_lVas4XQAAJ2W_.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2015775742013927446",
+     "title": "Simulated outcomes for Arsenal vs Manchester United",
+     "posted_utc": "2026-01-26T13:16:02.000Z",
+     "images": [
+      {
+       "file": "2026-01-25_man-utd_8.jpg",
+       "url": "https://pbs.twimg.com/media/G_l5WllX0AAm2XF.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2015594592708743383",
+     "title": "Arsenal first 30 minutes vs Manchester United",
+     "posted_utc": "2026-01-26T01:16:13.000Z",
+     "images": [
+      {
+       "file": "2026-01-25_man-utd_9.jpg",
+       "url": "https://pbs.twimg.com/media/G_jUmZAXwAIiPaQ.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-01-25_man-utd.md",
+   "highlights": "https://www.youtube.com/watch?v=0lp9kvScS-c"
+  },
+  {
+   "date": "2026-01-20",
+   "season": "2025-26",
+   "competition": "Champions League",
+   "team": "Men",
+   "home": "Inter",
+   "away": "Arsenal",
+   "opponent": "Inter",
+   "venue": "A",
+   "score": "1-3",
+   "xg": "1.4-2.1",
+   "image_count": 7,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "3"
+    ],
+    "Expected Goals": [
+     "1.4",
+     "2.1"
+    ],
+    "Shots": [
+     "18",
+     "17"
+    ],
+    "Shots On Target (PSxG)": [
+     "4 (0.8)",
+     "6 (2.8)"
+    ],
+    "Open Play Shots": [
+     "12",
+     "12"
+    ],
+    "Possession": [
+     "51.4%",
+     "48.6%"
+    ],
+    "Passes (Completed)": [
+     "468 (392)",
+     "443 (355)"
+    ],
+    "Field Tilt": [
+     "44.5%",
+     "55.5%"
+    ],
+    "Final Third Entries": [
+     "45",
+     "34"
+    ],
+    "xT Created": [
+     "2.5",
+     "3.7"
+    ],
+    "Progressive Passes": [
+     "31",
+     "30"
+    ],
+    "Dribbles (Successful)": [
+     "11 (6)",
+     "20 (7)"
+    ],
+    "Tackles (Successful)": [
+     "29 (22)",
+     "20 (14)"
+    ],
+    "Interceptions": [
+     "11",
+     "6"
+    ],
+    "Clearances": [
+     "29",
+     "16"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2013733966516293951",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2013733966516293951",
+     "title": "Inter 1 (1.4)-(2.1) 3 Arsenal",
+     "posted_utc": "2026-01-20T22:02:45.000Z",
+     "images": [
+      {
+       "file": "2026-01-20_inter_1.jpg",
+       "url": "https://pbs.twimg.com/media/G_I4Xo5WIAE2sb1.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-20_inter_2.jpg",
+       "url": "https://pbs.twimg.com/media/G_I4Xn4W8AAgLF5.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-20_inter_3.jpg",
+       "url": "https://pbs.twimg.com/media/G_I4XrAWYAAahFh.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-20_inter_4.jpg",
+       "url": "https://pbs.twimg.com/media/G_I4XqOWcAEWSAX.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2013940146907853075",
+     "title": "Detailed Shot Map, Inter 1-3 Arsenal",
+     "posted_utc": "2026-01-21T11:42:02.000Z",
+     "images": [
+      {
+       "file": "2026-01-20_inter_5.jpg",
+       "url": "https://pbs.twimg.com/media/G_Lz44iWwAAfHJF.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-20_inter_6.jpg",
+       "url": "https://pbs.twimg.com/media/G_Lz45BXkAEHuvx.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2013998203813662837",
+     "title": "ShootingZone graphic using Inter vs Arsenal",
+     "posted_utc": "2026-01-21T15:32:44.000Z",
+     "images": [
+      {
+       "file": "2026-01-20_inter_7.jpg",
+       "url": "https://pbs.twimg.com/media/G_MosY8W4AA0_yz.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-01-20_inter.md",
+   "highlights": "https://www.youtube.com/watch?v=-5RM4tJV6vA"
+  },
+  {
+   "date": "2026-01-17",
+   "season": "2025-26",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Forest",
+   "away": "Arsenal",
+   "opponent": "Forest",
+   "venue": "A",
+   "score": "0-0",
+   "xg": "0.3-2.5",
+   "image_count": 14,
+   "team_stats": {
+    "Goals": [
+     "0",
+     "0"
+    ],
+    "Expected Goals": [
+     "0.3",
+     "2.5"
+    ],
+    "Shots": [
+     "6",
+     "15"
+    ],
+    "Shots On Target (PSxG)": [
+     "0 (0.0)",
+     "3 (2.0)"
+    ],
+    "Open Play Shots": [
+     "4",
+     "4"
+    ],
+    "Possession": [
+     "39.4%",
+     "60.6%"
+    ],
+    "Passes (Completed)": [
+     "342 (262)",
+     "525 (432)"
+    ],
+    "Field Tilt": [
+     "47.3%",
+     "52.7%"
+    ],
+    "Final Third Entries": [
+     "39",
+     "42"
+    ],
+    "xT Created": [
+     "1.3",
+     "4.5"
+    ],
+    "Progressive Passes": [
+     "25",
+     "34"
+    ],
+    "Dribbles (Successful)": [
+     "13 (2)",
+     "11 (4)"
+    ],
+    "Tackles (Successful)": [
+     "16 (12)",
+     "17 (15)"
+    ],
+    "Interceptions": [
+     "6",
+     "4"
+    ],
+    "Clearances": [
+     "35",
+     "28"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2012609087033188629",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2012609087033188629",
+     "title": "Nottingham Forest 0 (0.3)-(2.5) 0 Arsenal",
+     "posted_utc": "2026-01-17T19:32:53.000Z",
+     "images": [
+      {
+       "file": "2026-01-17_forest_1.jpg",
+       "url": "https://pbs.twimg.com/media/G-45TDXWUAAm-ZT.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-17_forest_2.jpg",
+       "url": "https://pbs.twimg.com/media/G-45TBkWUAA7nOY.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-17_forest_3.jpg",
+       "url": "https://pbs.twimg.com/media/G-45TD5XwAADaAG.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-17_forest_4.jpg",
+       "url": "https://pbs.twimg.com/media/G-45TBUWoAAW6rF.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2012612710324691155",
+     "title": "Nottingham Forest 0-0 Arsenal - Simulated Goal Outcomes",
+     "posted_utc": "2026-01-17T19:47:17.000Z",
+     "images": [
+      {
+       "file": "2026-01-17_forest_5.jpg",
+       "url": "https://pbs.twimg.com/media/G-48l6lWoAEVPI3.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-17_forest_6.jpg",
+       "url": "https://pbs.twimg.com/media/G-48l5qWIAAk2aH.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2012613464045359125",
+     "title": "Arsenal - Shot Map, Nottingham Forest 0-0 Arsenal",
+     "posted_utc": "2026-01-17T19:50:17.000Z",
+     "images": [
+      {
+       "file": "2026-01-17_forest_7.jpg",
+       "url": "https://pbs.twimg.com/media/G-49RxLWYAEXLnQ.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2012614664752885996",
+     "title": "Nottingham Forest vs Arsenal Deserve to win-o-meter",
+     "posted_utc": "2026-01-17T19:55:03.000Z",
+     "images": [
+      {
+       "file": "2026-01-17_forest_8.jpg",
+       "url": "https://pbs.twimg.com/media/G-4-Xr-W0AAhyuG.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2012615935455105381",
+     "title": "Nottingham Forest vs Arsenal Pass Networks",
+     "posted_utc": "2026-01-17T20:00:06.000Z",
+     "images": [
+      {
+       "file": "2026-01-17_forest_9.jpg",
+       "url": "https://pbs.twimg.com/media/G-4_hsMXIAATI51.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-17_forest_10.jpg",
+       "url": "https://pbs.twimg.com/media/G-4_hmXXgAA9xDN.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-17_forest_11.jpg",
+       "url": "https://pbs.twimg.com/media/G-4_hpHWsAALX4R.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-17_forest_12.jpg",
+       "url": "https://pbs.twimg.com/media/G-4_hs9WYAIWWY1.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2013244552572756334",
+     "title": "Arsenal without Odegaard after Nottingham Forest",
+     "posted_utc": "2026-01-19T13:38:00.000Z",
+     "images": [
+      {
+       "file": "2026-01-17_forest_13.jpg",
+       "url": "https://pbs.twimg.com/media/G_B7P5XXAAA31bl.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2012951142410432567",
+     "title": "Odegaard lineup ratings after Nottingham Forest",
+     "posted_utc": "2026-01-18T18:12:05.000Z",
+     "images": [
+      {
+       "file": "2026-01-17_forest_14.jpg",
+       "url": "https://pbs.twimg.com/media/G-9wZQtXcAA870n.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-01-17_forest.md",
+   "highlights": "https://www.youtube.com/watch?v=krpdX6jfXrE"
+  },
+  {
+   "date": "2026-01-14",
+   "season": "2025-26",
+   "competition": "League Cup",
+   "team": "Men",
+   "home": "Chelsea",
+   "away": "Arsenal",
+   "opponent": "Chelsea",
+   "venue": "A",
+   "score": "2-3",
+   "xg": null,
+   "image_count": 0,
+   "team_stats": null,
+   "full_time_post": "",
+   "posts": [],
+   "report": "2026-01-14_chelsea.md",
+   "highlights": "https://www.youtube.com/watch?v=STY0SqRKR5c"
+  },
+  {
+   "date": "2026-01-11",
+   "season": "2025-26",
+   "competition": "FA Cup",
+   "team": "Men",
+   "home": "Portsmouth",
+   "away": "Arsenal",
+   "opponent": "Portsmouth",
+   "venue": "A",
+   "score": "1-4",
+   "xg": "0.9-2.3",
+   "image_count": 5,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "4"
+    ],
+    "Expected Goals": [
+     "0.9",
+     "2.3"
+    ],
+    "Shots": [
+     "13",
+     "15"
+    ],
+    "Shots On Target (PSxG)": [
+     "5 (1.4)",
+     "4 (1.5)"
+    ],
+    "Open Play Shots": [
+     "8",
+     "9"
+    ],
+    "Possession": [
+     "38.8%",
+     "61.2%"
+    ],
+    "Passes (Completed)": [
+     "290 (202)",
+     "458 (381)"
+    ],
+    "Field Tilt": [
+     "41.1%",
+     "58.9%"
+    ],
+    "Final Third Entries": [
+     "23",
+     "39"
+    ],
+    "xT Created": [
+     "1.7",
+     "4.2"
+    ],
+    "Progressive Passes": [
+     "13",
+     "34"
+    ],
+    "Dribbles (Successful)": [
+     "12 (5)",
+     "13 (4)"
+    ],
+    "Tackles (Successful)": [
+     "21 (17)",
+     "13 (8)"
+    ],
+    "Interceptions": [
+     "8",
+     "9"
+    ],
+    "Clearances": [
+     "27",
+     "18"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2010398809948377360",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2010398809948377360",
+     "title": "Portsmouth 1 (0.9)-(2.3) 4 Arsenal",
+     "posted_utc": "2026-01-11T17:10:02.000Z",
+     "images": [
+      {
+       "file": "2026-01-11_portsmouth_1.jpg",
+       "url": "https://pbs.twimg.com/media/G-ZfD74XMAAWxKa.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-11_portsmouth_2.jpg",
+       "url": "https://pbs.twimg.com/media/G-ZfD4lXwAAUYBx.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-11_portsmouth_3.jpg",
+       "url": "https://pbs.twimg.com/media/G-ZfD_FWgAAz7g-.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-11_portsmouth_4.jpg",
+       "url": "https://pbs.twimg.com/media/G-ZfD7RXIAA2FgL.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2010435518010368509",
+     "title": "Arsenal progressive passes, box completions and key passes versus Portsmouth",
+     "posted_utc": "2026-01-11T19:35:54.000Z",
+     "images": [
+      {
+       "file": "2026-01-11_portsmouth_5.jpg",
+       "url": "https://pbs.twimg.com/media/G-aAcv6WQAEUsOD.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-01-11_portsmouth.md",
+   "highlights": "https://www.youtube.com/watch?v=KfKAaSGHfX0"
+  },
+  {
+   "date": "2026-01-08",
+   "season": "2025-26",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Liverpool",
+   "opponent": "Liverpool",
+   "venue": "H",
+   "score": "0-0",
+   "xg": "0.6-0.3",
+   "image_count": 10,
+   "team_stats": {
+    "Goals": [
+     "0",
+     "0"
+    ],
+    "Expected Goals": [
+     "0.6",
+     "0.3"
+    ],
+    "Shots": [
+     "9",
+     "8"
+    ],
+    "Shots On Target (PSxG)": [
+     "4 (0.8)",
+     "0 (0.0)"
+    ],
+    "Open Play Shots": [
+     "7",
+     "6"
+    ],
+    "Possession": [
+     "47.7%",
+     "52.3%"
+    ],
+    "Passes (Completed)": [
+     "474 (399)",
+     "520 (453)"
+    ],
+    "Field Tilt": [
+     "59.9%",
+     "40.1%"
+    ],
+    "Final Third Entries": [
+     "55",
+     "60"
+    ],
+    "xT Created": [
+     "2.6",
+     "0.7"
+    ],
+    "Progressive Passes": [
+     "29",
+     "19"
+    ],
+    "Dribbles (Successful)": [
+     "15 (8)",
+     "12 (8)"
+    ],
+    "Tackles (Successful)": [
+     "19 (11)",
+     "18 (10)"
+    ],
+    "Interceptions": [
+     "7",
+     "8"
+    ],
+    "Clearances": [
+     "16",
+     "24"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2009387153621496223",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2009387153621496223",
+     "title": "Arsenal 0 (0.6)-(0.3) 0 Liverpool",
+     "posted_utc": "2026-01-08T22:10:04.000Z",
+     "images": [
+      {
+       "file": "2026-01-08_liverpool_1.jpg",
+       "url": "https://pbs.twimg.com/media/G-LG907XwAAeK-F.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-08_liverpool_2.jpg",
+       "url": "https://pbs.twimg.com/media/G-LG9ufW4AIXDEt.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-08_liverpool_3.jpg",
+       "url": "https://pbs.twimg.com/media/G-LG9xvWIAAZoMv.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-08_liverpool_4.jpg",
+       "url": "https://pbs.twimg.com/media/G-LG91JXUAAvYly.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2009790148209254626",
+     "title": "Liverpool open play final third passes, Arsenal 0-0 Liverpool",
+     "posted_utc": "2026-01-10T00:51:26.000Z",
+     "images": [
+      {
+       "file": "2026-01-08_liverpool_5.jpg",
+       "url": "https://pbs.twimg.com/media/G-Q1fNvXcAADQeM.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2009821785756188769",
+     "title": "Liverpool possession without cutting edge, Arsenal 0-0 Liverpool",
+     "posted_utc": "2026-01-10T02:57:09.000Z",
+     "images": [
+      {
+       "file": "2026-01-08_liverpool_6.jpg",
+       "url": "https://pbs.twimg.com/media/G-RSQxXbYAA7j3F.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-08_liverpool_7.jpg",
+       "url": "https://pbs.twimg.com/media/G-RSQxaboAAW1wc.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-08_liverpool_8.jpg",
+       "url": "https://pbs.twimg.com/media/G-RSQxbasAINPgY.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2009955163822531042",
+     "title": "Liverpool first-half and second-half threat, Arsenal 0-0 Liverpool",
+     "posted_utc": "2026-01-10T11:47:08.000Z",
+     "images": [
+      {
+       "file": "2026-01-08_liverpool_9.jpg",
+       "url": "https://pbs.twimg.com/media/G-TLkWvbMAE5k44.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-08_liverpool_10.jpg",
+       "url": "https://pbs.twimg.com/media/G-TLkWvbMAA-ruj.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-01-08_liverpool.md",
+   "highlights": "https://www.youtube.com/watch?v=suYEyRaclGc"
+  },
+  {
+   "date": "2026-01-03",
+   "season": "2025-26",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Bournemouth",
+   "away": "Arsenal",
+   "opponent": "Bournemouth",
+   "venue": "A",
+   "score": "2-3",
+   "xg": "1.0-1.0",
+   "image_count": 5,
+   "team_stats": {
+    "Goals": [
+     "2",
+     "3"
+    ],
+    "Expected Goals": [
+     "1.0",
+     "1.0"
+    ],
+    "Shots": [
+     "15",
+     "12"
+    ],
+    "Shots On Target (PSxG)": [
+     "3 (1.0)",
+     "5 (2.0)"
+    ],
+    "Open Play Shots": [
+     "11",
+     "8"
+    ],
+    "Possession": [
+     "42.8%",
+     "57.2%"
+    ],
+    "Passes (Completed)": [
+     "361 (266)",
+     "482 (375)"
+    ],
+    "Field Tilt": [
+     "43.6%",
+     "56.4%"
+    ],
+    "Final Third Entries": [
+     "37",
+     "48"
+    ],
+    "xT Created": [
+     "1.8",
+     "2.8"
+    ],
+    "Progressive Passes": [
+     "32",
+     "29"
+    ],
+    "Dribbles (Successful)": [
+     "20 (9)",
+     "17 (6)"
+    ],
+    "Tackles (Successful)": [
+     "22 (16)",
+     "31 (22)"
+    ],
+    "Interceptions": [
+     "4",
+     "6"
+    ],
+    "Clearances": [
+     "33",
+     "30"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2007535360704754075",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2007535360704754075",
+     "title": "Bournemouth 2 (1.0)-(1.0) 3 Arsenal",
+     "posted_utc": "2026-01-03T19:31:42.000Z",
+     "images": [
+      {
+       "file": "2026-01-03_bournemouth_1.jpg",
+       "url": "https://pbs.twimg.com/media/G9wyxUEWsAAuMHY.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-03_bournemouth_2.jpg",
+       "url": "https://pbs.twimg.com/media/G9wyxRcWgAAoAMg.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-03_bournemouth_3.jpg",
+       "url": "https://pbs.twimg.com/media/G9wyxS7XIAAlCOm.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-01-03_bournemouth_4.jpg",
+       "url": "https://pbs.twimg.com/media/G9wyxSPXUAABQSC.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2007540732140171685",
+     "title": "Bournemouth vs Arsenal Deserve to win-o-meter",
+     "posted_utc": "2026-01-03T19:53:03.000Z",
+     "images": [
+      {
+       "file": "2026-01-03_bournemouth_5.jpg",
+       "url": "https://pbs.twimg.com/media/G9w3p81WkAA0jhB.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-01-03_bournemouth.md",
+   "highlights": "https://www.youtube.com/watch?v=EOUR63odwx4"
+  },
+  {
+   "date": "2025-12-30",
+   "season": "2025-26",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Villa",
+   "opponent": "Villa",
+   "venue": "H",
+   "score": "4-1",
+   "xg": "3.4-2.4",
+   "image_count": 18,
+   "team_stats": {
+    "Goals": [
+     "4",
+     "1"
+    ],
+    "Expected Goals": [
+     "3.4",
+     "2.4"
+    ],
+    "Shots": [
+     "22",
+     "11"
+    ],
+    "Shots On Target (PSxG)": [
+     "7 (3.2)",
+     "3 (2.0)"
+    ],
+    "Open Play Shots": [
+     "19",
+     "8"
+    ],
+    "Possession": [
+     "46.8%",
+     "53.2%"
+    ],
+    "Passes (Completed)": [
+     "370 (316)",
+     "421 (357)"
+    ],
+    "Field Tilt": [
+     "63.6%",
+     "36.4%"
+    ],
+    "Final Third Entries": [
+     "44",
+     "33"
+    ],
+    "xT Created": [
+     "4.2",
+     "1.6"
+    ],
+    "Progressive Passes": [
+     "27",
+     "17"
+    ],
+    "Dribbles (Successful)": [
+     "8 (5)",
+     "16 (8)"
+    ],
+    "Tackles (Successful)": [
+     "25 (17)",
+     "15 (10)"
+    ],
+    "Interceptions": [
+     "8",
+     "3"
+    ],
+    "Clearances": [
+     "18",
+     "17"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2006128646243627261",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2006128646243627261",
+     "title": "Arsenal 4 (3.4)-(2.4) 1 Aston Villa",
+     "posted_utc": "2025-12-30T22:21:55.000Z",
+     "images": [
+      {
+       "file": "2025-12-30_villa_1.jpg",
+       "url": "https://pbs.twimg.com/media/G9czXtnW4AA3_Ss.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-30_villa_2.jpg",
+       "url": "https://pbs.twimg.com/media/G9czXyvXIAAF4au.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-30_villa_3.jpg",
+       "url": "https://pbs.twimg.com/media/G9czXyGXoAAPHIY.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-30_villa_4.jpg",
+       "url": "https://pbs.twimg.com/media/G9czXugWMAA74cM.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2006133758232064056",
+     "title": "Arsenal - Detailed Shot Map, Arsenal 4-1 Aston Villa",
+     "posted_utc": "2025-12-30T22:42:14.000Z",
+     "images": [
+      {
+       "file": "2025-12-30_villa_5.jpg",
+       "url": "https://pbs.twimg.com/media/G9c4BTxWoAADWRC.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2006134541606391995",
+     "title": "Arsenal vs Aston Villa Deserve to win-o-meter",
+     "posted_utc": "2025-12-30T22:45:21.000Z",
+     "images": [
+      {
+       "file": "2025-12-30_villa_6.jpg",
+       "url": "https://pbs.twimg.com/media/G9c4u5bWQAAXQRj.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-30_villa_7.jpg",
+       "url": "https://pbs.twimg.com/media/G9c4u4ZWgAAIIhC.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2006135722466488434",
+     "title": "Arsenal vs Aston Villa Pass Networks",
+     "posted_utc": "2025-12-30T22:50:03.000Z",
+     "images": [
+      {
+       "file": "2025-12-30_villa_8.jpg",
+       "url": "https://pbs.twimg.com/media/G9c5zjpWsAEnnb4.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-30_villa_9.jpg",
+       "url": "https://pbs.twimg.com/media/G9c5zh4XsAAFFLy.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-30_villa_10.jpg",
+       "url": "https://pbs.twimg.com/media/G9c5zhnWkAASU6d.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-30_villa_11.jpg",
+       "url": "https://pbs.twimg.com/media/G9c5zmZWUAA9jgC.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2006136893616865435",
+     "title": "Arsenal average positions, Arsenal vs Aston Villa",
+     "posted_utc": "2025-12-30T22:54:42.000Z",
+     "images": [
+      {
+       "file": "2025-12-30_villa_12.jpg",
+       "url": "https://pbs.twimg.com/media/G9c6328a0AARlsO.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2006138252546191615",
+     "title": "Arsenal - Arsenal vs Aston Villa Goal Probability Added",
+     "posted_utc": "2025-12-30T23:00:06.000Z",
+     "images": [
+      {
+       "file": "2025-12-30_villa_13.jpg",
+       "url": "https://pbs.twimg.com/media/G9c8G68XUAIwIR0.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2006139761837125903",
+     "title": "Foul to card ratio, Arsenal vs Aston Villa",
+     "posted_utc": "2025-12-30T23:06:06.000Z",
+     "images": [
+      {
+       "file": "2025-12-30_villa_14.jpg",
+       "url": "https://pbs.twimg.com/media/G9c9e0eaYAE76x_.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2006140754515681583",
+     "title": "Arsenal goal distribution, Arsenal 4-1 Aston Villa",
+     "posted_utc": "2025-12-30T23:10:02.000Z",
+     "images": [
+      {
+       "file": "2025-12-30_villa_15.jpg",
+       "url": "https://pbs.twimg.com/media/G9c-YgZWsAI4RXo.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-30_villa_16.jpg",
+       "url": "https://pbs.twimg.com/media/G9c-YltXIAEK84p.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2006143270548623813",
+     "title": "Arsenal vs Aston Villa - Ball Progression",
+     "posted_utc": "2025-12-30T23:20:02.000Z",
+     "images": [
+      {
+       "file": "2025-12-30_villa_17.jpg",
+       "url": "https://pbs.twimg.com/media/G9dArCBXQAAzifs.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2006463129341841526",
+     "title": "Arsenal 4-1 Aston Villa compared to Premier League attacking performances",
+     "posted_utc": "2025-12-31T20:31:02.000Z",
+     "images": [
+      {
+       "file": "2025-12-30_villa_18.jpg",
+       "url": "https://pbs.twimg.com/media/G9hjlO2W4AAAoBU.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2025-12-30_villa.md",
+   "highlights": "https://www.youtube.com/watch?v=pWUF9w8lG4w"
+  },
+  {
+   "date": "2025-12-27",
+   "season": "2025-26",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Brighton",
+   "opponent": "Brighton",
+   "venue": "H",
+   "score": "2-1",
+   "xg": "2.0-0.7",
+   "image_count": 23,
+   "team_stats": {
+    "Goals": [
+     "2",
+     "1"
+    ],
+    "Expected Goals": [
+     "2.0",
+     "0.7"
+    ],
+    "Shots": [
+     "24",
+     "8"
+    ],
+    "Shots On Target (PSxG)": [
+     "6 (1.6)",
+     "3 (1.4)"
+    ],
+    "Open Play Shots": [
+     "17",
+     "7"
+    ],
+    "Possession": [
+     "53.4%",
+     "46.6%"
+    ],
+    "Passes (Completed)": [
+     "466 (383)",
+     "407 (328)"
+    ],
+    "Field Tilt": [
+     "69.1%",
+     "30.9%"
+    ],
+    "Final Third Entries": [
+     "51",
+     "34"
+    ],
+    "xT Created": [
+     "3.3",
+     "1.6"
+    ],
+    "Progressive Passes": [
+     "27",
+     "27"
+    ],
+    "Dribbles (Successful)": [
+     "13 (7)",
+     "9 (3)"
+    ],
+    "Tackles (Successful)": [
+     "14 (12)",
+     "24 (17)"
+    ],
+    "Interceptions": [
+     "9",
+     "5"
+    ],
+    "Clearances": [
+     "16",
+     "25"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2004961331112198450",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2004961331112198450",
+     "title": "Arsenal 2 (2.0)-(0.7) 1 Brighton",
+     "posted_utc": "2025-12-27T17:03:26.000Z",
+     "images": [
+      {
+       "file": "2025-12-27_brighton_1.jpg",
+       "url": "https://pbs.twimg.com/media/G9MNs8WXwAE5fx3.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_2.jpg",
+       "url": "https://pbs.twimg.com/media/G9MNtATX0AAbne6.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_3.jpg",
+       "url": "https://pbs.twimg.com/media/G9MNtBQWQAATO4o.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_4.jpg",
+       "url": "https://pbs.twimg.com/media/G9MNs_nWEAAA1jz.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2004964459580715092",
+     "title": "Arsenal vs Brighton Pass Networks",
+     "posted_utc": "2025-12-27T17:15:52.000Z",
+     "images": [
+      {
+       "file": "2025-12-27_brighton_5.jpg",
+       "url": "https://pbs.twimg.com/media/G9MQjM6WYAApqkQ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_6.jpg",
+       "url": "https://pbs.twimg.com/media/G9MQjK-WIAAcZEc.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_7.jpg",
+       "url": "https://pbs.twimg.com/media/G9MQjLAXcAAsMZf.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_8.jpg",
+       "url": "https://pbs.twimg.com/media/G9MQjKiXoAAjATG.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2004966772332499406",
+     "title": "Arsenal - Detailed Shot Map, Arsenal 2-1 Brighton",
+     "posted_utc": "2025-12-27T17:25:03.000Z",
+     "images": [
+      {
+       "file": "2025-12-27_brighton_9.jpg",
+       "url": "https://pbs.twimg.com/media/G9MSpnYXgAAG7xt.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_10.jpg",
+       "url": "https://pbs.twimg.com/media/G9MSpqsWcAAzeud.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_11.jpg",
+       "url": "https://pbs.twimg.com/media/G9MSpmFWcAA9vpy.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2004969283239973324",
+     "title": "Arsenal vs Brighton - Ball Progression",
+     "posted_utc": "2025-12-27T17:35:02.000Z",
+     "images": [
+      {
+       "file": "2025-12-27_brighton_12.jpg",
+       "url": "https://pbs.twimg.com/media/G9MU8BWWQAIbRQb.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2004971805593747643",
+     "title": "Arsenal vs Brighton Deserve to win-o-meter",
+     "posted_utc": "2025-12-27T17:45:03.000Z",
+     "images": [
+      {
+       "file": "2025-12-27_brighton_13.jpg",
+       "url": "https://pbs.twimg.com/media/G9MXOtjXEAA20G_.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2004975595231326698",
+     "title": "Arsenal and Brighton total xG, xA, Progressive passes, and Goal Probability Added",
+     "posted_utc": "2025-12-27T18:00:07.000Z",
+     "images": [
+      {
+       "file": "2025-12-27_brighton_14.jpg",
+       "url": "https://pbs.twimg.com/media/G9MarUwWkAAHlGF.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_15.jpg",
+       "url": "https://pbs.twimg.com/media/G9MarSXWYAADnTN.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_16.jpg",
+       "url": "https://pbs.twimg.com/media/G9MarX8W0AAehAr.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_17.jpg",
+       "url": "https://pbs.twimg.com/media/G9MarSQWkAAyRex.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2005183195323523178",
+     "title": "Arsenal progressive passes, penalty box completions, and key passes vs Brighton",
+     "posted_utc": "2025-12-28T07:45:02.000Z",
+     "images": [
+      {
+       "file": "2025-12-27_brighton_18.jpg",
+       "url": "https://pbs.twimg.com/media/G9PXfSfWAAATa3H.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2005263538898739203",
+     "title": "Brighton threat after Gyokeres went off, Arsenal 2-1 Brighton",
+     "posted_utc": "2025-12-28T13:04:18.000Z",
+     "images": [
+      {
+       "file": "2025-12-27_brighton_19.jpg",
+       "url": "https://pbs.twimg.com/media/G9Qf9gzb0AAQ1Co.png?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_20.jpg",
+       "url": "https://pbs.twimg.com/media/G9QgA7Ja4AAXR5B.png?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-27_brighton_21.jpg",
+       "url": "https://pbs.twimg.com/media/G9QgXZabsAAIF9a.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2005432420309352828",
+     "title": "Second ball wins and shot-creating xG, Arsenal vs Brighton",
+     "posted_utc": "2025-12-29T00:15:22.000Z",
+     "images": [
+      {
+       "file": "2025-12-27_brighton_22.jpg",
+       "url": "https://pbs.twimg.com/media/G9S6KLGWMAAERzm.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2005433401998983385",
+     "title": "First-time shots after Arsenal vs Brighton",
+     "posted_utc": "2025-12-29T00:19:16.000Z",
+     "images": [
+      {
+       "file": "2025-12-27_brighton_23.jpg",
+       "url": "https://pbs.twimg.com/media/G9S61jLasAA5NHj.png?name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2025-12-27_brighton.md",
+   "highlights": "https://www.youtube.com/watch?v=NuFSUV9Qj_A"
+  },
+  {
+   "date": "2025-12-23",
+   "season": "2025-26",
+   "competition": "League Cup",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Palace",
+   "opponent": "Palace",
+   "venue": "H",
+   "score": "1-1 (8-7 pens)",
+   "xg": "3.1-0.8",
+   "image_count": 6,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "1"
+    ],
+    "Expected Goals": [
+     "3.1",
+     "0.8"
+    ],
+    "Shots": [
+     "25",
+     "8"
+    ],
+    "Shots On Target (PSxG)": [
+     "7 (3.5)",
+     "1 (0.5)"
+    ],
+    "Open Play Shots": [
+     "12",
+     "5"
+    ],
+    "Possession": [
+     "68.3%",
+     "31.7%"
+    ],
+    "Passes (Completed)": [
+     "578 (464)",
+     "268 (177)"
+    ],
+    "Field Tilt": [
+     "75.4%",
+     "24.6%"
+    ],
+    "Final Third Entries": [
+     "56",
+     "22"
+    ],
+    "xT Created": [
+     "4.5",
+     "1.2"
+    ],
+    "Progressive Passes": [
+     "40",
+     "23"
+    ],
+    "Dribbles (Successful)": [
+     "19 (9)",
+     "6 (2)"
+    ],
+    "Tackles (Successful)": [
+     "10 (8)",
+     "28 (19)"
+    ],
+    "Interceptions": [
+     "7",
+     "6"
+    ],
+    "Clearances": [
+     "17",
+     "54"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2003591718512283937",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2003591718512283937",
+     "title": "Arsenal 1 (3.1)-(0.8) 1 Crystal Palace",
+     "posted_utc": "2025-12-23T22:21:05.000Z",
+     "images": [
+      {
+       "file": "2025-12-23_palace_1.jpg",
+       "url": "https://pbs.twimg.com/media/G84wDB4W8AAcu2M.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-23_palace_2.jpg",
+       "url": "https://pbs.twimg.com/media/G84wDByXgAAQL-0.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-23_palace_3.jpg",
+       "url": "https://pbs.twimg.com/media/G84wDErXUAAsGKM.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2025-12-23_palace_4.jpg",
+       "url": "https://pbs.twimg.com/media/G84wDFrXEAApMSX.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2003732383464370646",
+     "title": "Simulation of Arsenal chances vs Crystal Palace",
+     "posted_utc": "2025-12-24T07:40:02.000Z",
+     "images": [
+      {
+       "file": "2025-12-23_palace_5.jpg",
+       "url": "https://pbs.twimg.com/media/G86v-7zWcAArryW.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2003842094331547855",
+     "title": "Arsenal shots on target map vs Crystal Palace",
+     "posted_utc": "2025-12-24T14:55:59.000Z",
+     "images": [
+      {
+       "file": "2025-12-23_palace_6.jpg",
+       "url": "https://pbs.twimg.com/media/G88TtGabkAElHPS.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2025-12-23_palace.md",
+   "highlights": "https://www.youtube.com/watch?v=iAVk53yxvpo"
   }
  ],
  "default_season": "2026-27",

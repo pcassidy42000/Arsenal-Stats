@@ -184,7 +184,7 @@ def normalize_match(raw: dict) -> dict:
         die("match file must be a JSON object")
     assert_mens(raw)
     required = ["date", "competition", "opponent", "venue", "score", "posts"]
-    missing = [key for key in required if not raw.get(key)]
+    missing = [key for key in required if key not in raw or raw.get(key) in (None, "")]
     if missing:
         die(f"match is missing {', '.join(missing)}")
     venue = str(raw["venue"]).strip().upper()
@@ -258,7 +258,7 @@ def normalize_match(raw: dict) -> dict:
         "xg": xg,
         "image_count": image_count,
         "team_stats": raw.get("team_stats"),
-        "full_time_post": raw.get("full_time_post") or posts[0]["url"],
+        "full_time_post": raw.get("full_time_post") or (posts[0]["url"] if posts else ""),
         "posts": posts,
     }
 
