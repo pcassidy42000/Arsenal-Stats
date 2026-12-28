@@ -4,10 +4,22 @@ import path from "node:path";
 import test from "node:test";
 import matches from "../data/matches.json" with { type: "json" };
 
+test("default season stays 2026-27", () => {
+  assert.equal(matches.season, "2026-27");
+  assert.equal(matches.default_season || matches.season, "2026-27");
+  const current = matches.matches.filter((match) => (match.season || "2026-27") === "2026-27");
+  assert.ok(current.length >= 24);
+  assert.equal(current[0].date, "2026-12-27");
+  assert.equal(current.at(-1).date, "2026-08-16");
+});
+
 test("archive is men's matches only", () => {
   assert.ok(matches.matches.length >= 13);
   for (const match of matches.matches) {
     assert.equal(match.team, "Men");
+    if (match.season != null) {
+      assert.match(match.season, /^202[56]-2[67]$/);
+    }
     const blob = JSON.stringify(match).toLowerCase();
     assert.equal(blob.includes("women"), false);
     assert.equal(blob.includes("wsl"), false);

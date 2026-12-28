@@ -1,14 +1,15 @@
-# Arsenal 2026–27 · Cannon Stats
+# Arsenal Cannon Stats
 
 Static gallery of the post-match graphics [**@scottjwillis**](https://x.com/scottjwillis) publishes after every Arsenal **men's** match. Women's matches are not included.
 
-The 2026–27 archive starts with 13 matches and 298 images. Originals live in `public/images/` and ~400px WebP thumbnails live in `public/thumbs/`. Pages load the thumbnails. The lightbox loads the local original. Nothing is hotlinked.
+The site opens on 2026–27. A season selector switches to 2025–26. Originals live in `public/images/` and ~400px WebP thumbnails live in `public/thumbs/`. Pages load the thumbnails. The lightbox loads the local original. Nothing is hotlinked.
 
 ## Views
 
 - **Fixtures** (default). One row per match, newest first. Each row shows the date, competition, opponent, home/away, Arsenal-first score with W/D/L, and xG, then that match's graphics in post order. The strips scroll sideways together, so one row's scroll moves the rest to the same offset.
 - **Match gallery.** Pick a match. Graphics are grouped under the post they came from, with a link back to the source post.
-- **Competition filter.** All, Community Shield, Premier League, Champions League, League Cup.
+- **Season selector.** 2026–27 is the default. 2025–26 is the previous season.
+- **Competition filter.** All, Community Shield, Premier League, Champions League, League Cup, FA Cup.
 
 Click a thumbnail for the full-size image. Previous and next buttons, the left and right arrow keys, and a horizontal swipe move through that match. Up and down buttons, the up and down arrow keys, and a vertical swipe move to the newer or older match in the current filter, opening the same kind of graphic. The caption shows the opponent and date. Esc closes the lightbox. The footer of the lightbox links to the original image file on X and to the source post.
 
@@ -68,7 +69,7 @@ Save a single match as JSON. `team` must be men's. Image URLs should be `pbs.twi
 }
 ```
 
-`competition` is one of `Premier League`, `Champions League`, `League Cup`, or `Community Shield`. `venue` is `H` or `A`. `score` and `xg` are home–away. Filenames must be unique across the archive.
+`competition` is one of `Premier League`, `Champions League`, `League Cup`, `FA Cup`, or `Community Shield`. `venue` is `H`, `A`, or `N` for a neutral final. `season` is `2026-27` or `2025-26`, and defaults to `2026-27`. `score` and `xg` are home–away. A shoot-out can be stored as `1-1 (4-3 pens)`. Filenames must be unique across the archive.
 
 ```bash
 scripts/add-match path/to/match.json

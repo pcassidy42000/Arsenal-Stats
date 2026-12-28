@@ -11,11 +11,15 @@ const reportFiles = import.meta.glob("../data/reports/*.md", {
   eager: true,
 });
 
+const DEFAULT_SEASON = matchesFile.default_season || matchesFile.season || "2026-27";
+const SEASON_ORDER = ["2026-27", "2025-26"];
+
 const COMP_ORDER = [
   "Community Shield",
   "Premier League",
   "Champions League",
   "League Cup",
+  "FA Cup",
 ];
 
 const COMP_INITIALS = {
@@ -39,28 +43,55 @@ function competitionInitials(name) {
   return (initials || String(name || "").slice(0, 3).toUpperCase()).slice(0, 4);
 }
 
+function matchSeason(match) {
+  return match.season || DEFAULT_SEASON;
+}
+
+function seasonLabel(season) {
+  return String(season || "").replace("-", "–");
+}
+
 const matches = [...matchesFile.matches]
   .filter((match) => match.team === "Men")
   .sort(compareMatches);
 
+const seasons = [...SEASON_ORDER];
+
 const state = {
   view: "fixtures",
+  season: DEFAULT_SEASON,
   competition: "All",
-  matchDate: matches[0]?.date ?? null,
+  matchDate: matches.find((match) => matchSeason(match) === DEFAULT_SEASON)?.date ?? matches[0]?.date ?? null,
   lightbox: null,
   report: null,
 };
 
 const app = document.querySelector("#app");
 
+function seasonMatches() {
+  return matches.filter((match) => matchSeason(match) === state.season);
+}
+
 function competitions() {
-  const present = new Set(matches.map((match) => match.competition));
-  return COMP_ORDER.filter((name) => present.has(name));
+  const present = new Set(seasonMatches().map((match) => match.competition));
+  const ordered = COMP_ORDER.filter((name) => present.has(name));
+  for (const name of present) {
+    if (!ordered.includes(name)) ordered.push(name);
+  }
+  return ordered;
 }
 
 function visibleMatches() {
-  if (state.competition === "All") return matches;
-  return matches.filter((match) => match.competition === state.competition);
+  const list = seasonMatches();
+  if (state.competition === "All") return list;
+  return list.filter((match) => match.competition === state.competition);
+}
+
+function venueTitle(venue) {
+  if (venue === "H") return "Home";
+  if (venue === "A") return "Away";
+  if (venue === "N") return "Neutral";
+  return venue;
 }
 
 function flatImages(match) {
@@ -202,7 +233,7 @@ function renderHeader(list) {
       el("div", {}, [
         el("h1", { text: "ARSENAL" }),
         el("p", {}, [
-          document.createTextNode("Men's 2026–27 · graphics by "),
+          document.createTextNode(`Men's ${seasonLabel(state.season)} · graphics by `),
           el("a", {
             href: "https://x.com/scottjwillis",
             target: "_blank",
@@ -236,6 +267,24 @@ function renderToolbar() {
       }),
     );
   }
+  const seasonPicker = el("div", { class: "seasons", role: "group", "aria-label": "Season" });
+  for (const season of seasons) {
+    seasonPicker.append(
+      el("button", {
+        type: "button",
+        ariaPressed: state.season === season,
+        text: seasonLabel(season),
+        onClick: () => {
+          state.season = season;
+          state.competition = "All";
+          state.matchDate = visibleMatches()[0]?.date ?? null;
+          document.title = `Arsenal ${seasonLabel(state.season)} · Cannon Stats`;
+          syncHash();
+          render();
+        },
+      }),
+    );
+  }
   const filters = el("div", { class: "filters", role: "group", "aria-label": "Competition" });
   for (const name of ["All", ...competitions()]) {
     filters.append(
@@ -253,7 +302,7 @@ function renderToolbar() {
       }),
     );
   }
-  return el("div", { class: "toolbar wrap" }, [views, filters]);
+  return el("div", { class: "toolbar wrap" }, [views, seasonPicker, filters]);
 }
 
 function reportSource(match) {
@@ -339,7 +388,7 @@ function renderFixture(match) {
     ]),
     el("h2", { class: "opponent" }, [
       document.createTextNode(match.opponent),
-      el("span", { class: "venue", title: match.venue === "H" ? "Home" : "Away", text: match.venue }),
+      el("span", { class: "venue", title: venueTitle(match.venue), text: match.venue }),
     ]),
     el("div", { class: "scoreline" }, [
       el("div", { class: "score", text: score }),
@@ -739,6 +788,7 @@ function bindStripDrag(strip) {
 function syncHash() {
   const params = new URLSearchParams();
   params.set("view", state.view);
+  if (state.season !== DEFAULT_SEASON) params.set("season", state.season);
   if (state.competition !== "All") params.set("comp", state.competition);
   if (state.view === "gallery" && state.matchDate) params.set("match", state.matchDate);
   const next = `#${params.toString()}`;
@@ -749,10 +799,17 @@ function readHash() {
   const params = new URLSearchParams(location.hash.replace(/^#/, ""));
   const view = params.get("view");
   if (view === "gallery" || view === "fixtures") state.view = view;
+  const season = params.get("season");
+  if (season && seasons.includes(season)) state.season = season;
+  else state.season = DEFAULT_SEASON;
   const comp = params.get("comp");
   if (comp && (comp === "All" || competitions().includes(comp))) state.competition = comp;
+  else state.competition = "All";
   const match = params.get("match");
-  if (match && matches.some((item) => item.date === match)) state.matchDate = match;
+  if (match && seasonMatches().some((item) => item.date === match)) state.matchDate = match;
+  else if (!seasonMatches().some((item) => item.date === state.matchDate)) {
+    state.matchDate = visibleMatches()[0]?.date ?? null;
+  }
 }
 
 document.addEventListener("keydown", (event) => {
@@ -803,6 +860,7 @@ document.addEventListener("touchend", (event) => {
 }, { passive: true });
 
 readHash();
+document.title = `Arsenal ${seasonLabel(state.season)} · Cannon Stats`;
 render();
 window.addEventListener("hashchange", () => {
   readHash();

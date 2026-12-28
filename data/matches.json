@@ -5379,6 +5379,1539 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-05-30",
+   "season": "2025-26",
+   "competition": "Champions League",
+   "team": "Men",
+   "home": "PSG",
+   "away": "Arsenal",
+   "opponent": "PSG",
+   "venue": "N",
+   "score": "1-1 (4-3 pens)",
+   "xg": "2.9-1.5",
+   "image_count": 5,
+   "team_stats": {
+    "Goals": [
+     "5",
+     "4"
+    ],
+    "Expected Goals": [
+     "2.9",
+     "1.5"
+    ],
+    "Shots": [
+     "26",
+     "12"
+    ],
+    "Shots On Target (PSxG)": [
+     "9 (6.3)",
+     "4 (3.3)"
+    ],
+    "Open Play Shots": [
+     "16",
+     "5"
+    ],
+    "Possession": [
+     "75.1%",
+     "24.9%"
+    ],
+    "Passes (Completed)": [
+     "927 (817)",
+     "307 (203)"
+    ],
+    "Field Tilt": [
+     "76.0%",
+     "24.0%"
+    ],
+    "Final Third Entries": [
+     "131",
+     "29"
+    ],
+    "xT Created": [
+     "2.3",
+     "0.8"
+    ],
+    "Progressive Passes": [
+     "35",
+     "6"
+    ],
+    "Dribbles (Successful)": [
+     "19 (8)",
+     "11 (4)"
+    ],
+    "Tackles (Successful)": [
+     "33 (11)",
+     "55 (18)"
+    ],
+    "Interceptions": [
+     "8",
+     "7"
+    ],
+    "Clearances": [
+     "36",
+     "43"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2060802589021651223",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2060802589021651223",
+     "title": "Proud of the team, even though I am heart broken",
+     "posted_utc": "2026-05-30T19:16:39.000Z",
+     "images": [
+      {
+       "file": "2026-05-30_psg_1.jpg",
+       "url": "https://pbs.twimg.com/media/HJlxB7DXgAA432b.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-30_psg_2.jpg",
+       "url": "https://pbs.twimg.com/media/HJlxB7lWUAMNVHO.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-30_psg_3.jpg",
+       "url": "https://pbs.twimg.com/media/HJlxB8PWYAIEHrR.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-30_psg_4.jpg",
+       "url": "https://pbs.twimg.com/media/HJlxBz7XkAQcrJs.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2061092509246185639",
+     "title": "For the most part, Arsenal did an excellent job keeping PSG of getting the ball into the most dangerous locations yesterday.",
+     "posted_utc": "2026-05-31T14:28:42.000Z",
+     "images": [
+      {
+       "file": "2026-05-30_psg_5.jpg",
+       "url": "https://pbs.twimg.com/media/HJp4tvWXYAIFX04.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-05-30_psg.md",
+   "highlights": "https://www.youtube.com/watch?v=tRnJRQmVMTg"
+  },
+  {
+   "date": "2026-05-24",
+   "season": "2025-26",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Palace",
+   "away": "Arsenal",
+   "opponent": "Palace",
+   "venue": "A",
+   "score": "1-2",
+   "xg": "1.1-2.7",
+   "image_count": 23,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "2"
+    ],
+    "Expected Goals": [
+     "1.1",
+     "2.7"
+    ],
+    "Shots": [
+     "8",
+     "17"
+    ],
+    "Shots On Target (PSxG)": [
+     "3 (1.5)",
+     "7 (1.9)"
+    ],
+    "Open Play Shots": [
+     "7",
+     "14"
+    ],
+    "Possession": [
+     "39.2%",
+     "60.8%"
+    ],
+    "Passes (Completed)": [
+     "344 (267)",
+     "533 (468)"
+    ],
+    "Field Tilt": [
+     "35.2%",
+     "64.8%"
+    ],
+    "Final Third Entries": [
+     "32",
+     "63"
+    ],
+    "xT Created": [
+     "1.1",
+     "1.9"
+    ],
+    "Progressive Passes": [
+     "22",
+     "36"
+    ],
+    "Dribbles (Successful)": [
+     "12 (7)",
+     "20 (11)"
+    ],
+    "Tackles (Successful)": [
+     "49 (13)",
+     "25 (7)"
+    ],
+    "Interceptions": [
+     "8",
+     "6"
+    ],
+    "Clearances": [
+     "23",
+     "24"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2058595436567388187",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2058595436567388187",
+     "title": "Crystal Palace 1 - 2 Arsenal | Full Time | 1.1 - 2.7 xG",
+     "posted_utc": "2026-05-24T17:06:13.000Z",
+     "images": [
+      {
+       "file": "2026-05-24_palace_1.jpg",
+       "url": "https://pbs.twimg.com/media/HJGZovDWYAAu4J1.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_2.jpg",
+       "url": "https://pbs.twimg.com/media/HJGZoq2XsAAm6pN.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_3.jpg",
+       "url": "https://pbs.twimg.com/media/HJGZohCXgAAKX8P.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_4.jpg",
+       "url": "https://pbs.twimg.com/media/HJGZomDWcAA1Rpa.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2058596024550113763",
+     "title": "Crystal Palace 1 (1.1)-(2.7) 2 Arsenal",
+     "posted_utc": "2026-05-24T17:08:33.000Z",
+     "images": [
+      {
+       "file": "2026-05-24_palace_5.jpg",
+       "url": "https://pbs.twimg.com/media/HJGaK4bXsAAdrJR.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_6.jpg",
+       "url": "https://pbs.twimg.com/media/HJGaLBAX0AAlVwn.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_7.jpg",
+       "url": "https://pbs.twimg.com/media/HJGaK7FWUAAppHE.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_8.jpg",
+       "url": "https://pbs.twimg.com/media/HJGaK9eXQAAp29l.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2058597314411835608",
+     "title": "Crystal Palace 1 - 2 Arsenal - Passing Networks",
+     "posted_utc": "2026-05-24T17:13:41.000Z",
+     "images": [
+      {
+       "file": "2026-05-24_palace_9.jpg",
+       "url": "https://pbs.twimg.com/media/HJGbVO6XEAAi16U.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_10.jpg",
+       "url": "https://pbs.twimg.com/media/HJGbUVqXgAA4OK3.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_11.jpg",
+       "url": "https://pbs.twimg.com/media/HJGbUeIXUAAsnMi.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_12.jpg",
+       "url": "https://pbs.twimg.com/media/HJGbWC1W0AEwg1c.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2058598542248227210",
+     "title": "Arsenal - Attacking Contribution | Crystal Palace 1 - 2 Arsenal",
+     "posted_utc": "2026-05-24T17:18:34.000Z",
+     "images": [
+      {
+       "file": "2026-05-24_palace_13.jpg",
+       "url": "https://pbs.twimg.com/media/HJGcdfpWIAA2wrN.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_14.jpg",
+       "url": "https://pbs.twimg.com/media/HJGcdjbWMAA0R7g.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_15.jpg",
+       "url": "https://pbs.twimg.com/media/HJGcdd5XcAAKDPm.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_16.jpg",
+       "url": "https://pbs.twimg.com/media/HJGcdhuWkAAVlbi.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2058601059065462979",
+     "title": "Crystal Palace 1 - 2 Arsenal - Shot Maps",
+     "posted_utc": "2026-05-24T17:28:34.000Z",
+     "images": [
+      {
+       "file": "2026-05-24_palace_17.jpg",
+       "url": "https://pbs.twimg.com/media/HJGev9eXgAAJ6NQ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_18.jpg",
+       "url": "https://pbs.twimg.com/media/HJGewBnX0AA9Wmm.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_19.jpg",
+       "url": "https://pbs.twimg.com/media/HJGev-QWYAArzNU.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_20.jpg",
+       "url": "https://pbs.twimg.com/media/HJGevxxXMAAK-j_.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2058603576054763615",
+     "title": "Crystal Palace 1 - 2 Arsenal - Deserve to Win Meter",
+     "posted_utc": "2026-05-24T17:38:34.000Z",
+     "images": [
+      {
+       "file": "2026-05-24_palace_21.jpg",
+       "url": "https://pbs.twimg.com/media/HJGhCgxW8AARXgF.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2058606090988708347",
+     "title": "Arsenal's Ground and Air Duels - Crystal Palace (1 - 2) Arsenal",
+     "posted_utc": "2026-05-24T17:48:33.000Z",
+     "images": [
+      {
+       "file": "2026-05-24_palace_22.jpg",
+       "url": "https://pbs.twimg.com/media/HJGjU98X0AACxSS.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-24_palace_23.jpg",
+       "url": "https://pbs.twimg.com/media/HJGjU7sW0AADabE.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-05-24_palace.md",
+   "highlights": "https://www.youtube.com/watch?v=1nwKeHEj1_8"
+  },
+  {
+   "date": "2026-05-18",
+   "season": "2025-26",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Burnley",
+   "opponent": "Burnley",
+   "venue": "H",
+   "score": "1-0",
+   "xg": "1.2-0.2",
+   "image_count": 23,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "0"
+    ],
+    "Expected Goals": [
+     "1.2",
+     "0.2"
+    ],
+    "Shots": [
+     "13",
+     "5"
+    ],
+    "Shots On Target (PSxG)": [
+     "3 (1.9)",
+     "0 (0.0)"
+    ],
+    "Open Play Shots": [
+     "9",
+     "4"
+    ],
+    "Possession": [
+     "61.1%",
+     "38.9%"
+    ],
+    "Passes (Completed)": [
+     "529 (447)",
+     "337 (260)"
+    ],
+    "Field Tilt": [
+     "78.7%",
+     "21.3%"
+    ],
+    "Final Third Entries": [
+     "68",
+     "26"
+    ],
+    "xT Created": [
+     "2.3",
+     "0.8"
+    ],
+    "Progressive Passes": [
+     "39",
+     "14"
+    ],
+    "Dribbles (Successful)": [
+     "12 (2)",
+     "14 (4)"
+    ],
+    "Tackles (Successful)": [
+     "35 (16)",
+     "53 (21)"
+    ],
+    "Interceptions": [
+     "2",
+     "8"
+    ],
+    "Clearances": [
+     "12",
+     "22"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2056479664458129824",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2056479664458129824",
+     "title": "Arsenal 1 - 0 Burnley | Full Time | 1.2 - 0.2 xG",
+     "posted_utc": "2026-05-18T20:58:54.000Z",
+     "images": [
+      {
+       "file": "2026-05-18_burnley_1.jpg",
+       "url": "https://pbs.twimg.com/media/HIoVWj3XQAEOCVW.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_2.jpg",
+       "url": "https://pbs.twimg.com/media/HIoVWVgWQAA7M-V.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_3.jpg",
+       "url": "https://pbs.twimg.com/media/HIoVWfDXAAAmmjC.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_4.jpg",
+       "url": "https://pbs.twimg.com/media/HIoVWZiXMAACns1.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2056482289639379170",
+     "title": "Arsenal 1 (1.2)-(0.2) 0 Burnley",
+     "posted_utc": "2026-05-18T21:09:20.000Z",
+     "images": [
+      {
+       "file": "2026-05-18_burnley_5.jpg",
+       "url": "https://pbs.twimg.com/media/HIoXvW5W0AAkEvp.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_6.jpg",
+       "url": "https://pbs.twimg.com/media/HIoXvPVWkAAO0pa.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_7.jpg",
+       "url": "https://pbs.twimg.com/media/HIoXvT2XkAAmFSi.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_8.jpg",
+       "url": "https://pbs.twimg.com/media/HIoXvPCXEAAwpil.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2056483547716747507",
+     "title": "Arsenal 1 - 0 Burnley - Passing Networks",
+     "posted_utc": "2026-05-18T21:14:20.000Z",
+     "images": [
+      {
+       "file": "2026-05-18_burnley_9.jpg",
+       "url": "https://pbs.twimg.com/media/HIoY4cHWwAACalB.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_10.jpg",
+       "url": "https://pbs.twimg.com/media/HIoY4cNWwAE7OF2.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_11.jpg",
+       "url": "https://pbs.twimg.com/media/HIoY4diXcAAsUpd.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_12.jpg",
+       "url": "https://pbs.twimg.com/media/HIoY4dyWMAEBGtN.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2056484807815651705",
+     "title": "Arsenal - Attacking Contribution | Arsenal 1 - 0 Burnley",
+     "posted_utc": "2026-05-18T21:19:20.000Z",
+     "images": [
+      {
+       "file": "2026-05-18_burnley_13.jpg",
+       "url": "https://pbs.twimg.com/media/HIoaBrTXwAArCPq.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_14.jpg",
+       "url": "https://pbs.twimg.com/media/HIoaBqjWgAAvDEB.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_15.jpg",
+       "url": "https://pbs.twimg.com/media/HIoaBvSWAAAQen_.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_16.jpg",
+       "url": "https://pbs.twimg.com/media/HIoaB28XMAETBTL.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2056487321214615636",
+     "title": "Arsenal 1 - 0 Burnley - Shot Maps",
+     "posted_utc": "2026-05-18T21:29:19.000Z",
+     "images": [
+      {
+       "file": "2026-05-18_burnley_17.jpg",
+       "url": "https://pbs.twimg.com/media/HIocUJ0XMAAZFC9.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_18.jpg",
+       "url": "https://pbs.twimg.com/media/HIocUQeWoAA5VJX.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_19.jpg",
+       "url": "https://pbs.twimg.com/media/HIocT-QWsAANvk6.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_20.jpg",
+       "url": "https://pbs.twimg.com/media/HIocT6QX0AEF4Ko.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2056489837369127350",
+     "title": "Arsenal 1 - 0 Burnley - Deserve to Win Meter",
+     "posted_utc": "2026-05-18T21:39:19.000Z",
+     "images": [
+      {
+       "file": "2026-05-18_burnley_21.jpg",
+       "url": "https://pbs.twimg.com/media/HIoemuEXUAAtOOD.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2056492355482427662",
+     "title": "Arsenal's Ground and Air Duels - Arsenal (1 - 0) Burnley",
+     "posted_utc": "2026-05-18T21:49:19.000Z",
+     "images": [
+      {
+       "file": "2026-05-18_burnley_22.jpg",
+       "url": "https://pbs.twimg.com/media/HIog5WiWoAA1UAx.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-18_burnley_23.jpg",
+       "url": "https://pbs.twimg.com/media/HIog5QnXYAAHUtj.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-05-18_burnley.md",
+   "highlights": "https://www.youtube.com/watch?v=pqTGsF_MHRM"
+  },
+  {
+   "date": "2026-05-10",
+   "season": "2025-26",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "West Ham",
+   "away": "Arsenal",
+   "opponent": "West Ham",
+   "venue": "A",
+   "score": "0-1",
+   "xg": "1.4-1.5",
+   "image_count": 23,
+   "team_stats": {
+    "Goals": [
+     "0",
+     "1"
+    ],
+    "Expected Goals": [
+     "1.4",
+     "1.5"
+    ],
+    "Shots": [
+     "9",
+     "15"
+    ],
+    "Shots On Target (PSxG)": [
+     "3 (1.0)",
+     "4 (1.8)"
+    ],
+    "Open Play Shots": [
+     "7",
+     "6"
+    ],
+    "Possession": [
+     "36.2%",
+     "63.8%"
+    ],
+    "Passes (Completed)": [
+     "296 (191)",
+     "522 (419)"
+    ],
+    "Field Tilt": [
+     "35.1%",
+     "64.9%"
+    ],
+    "Final Third Entries": [
+     "30",
+     "50"
+    ],
+    "xT Created": [
+     "1.2",
+     "1.8"
+    ],
+    "Progressive Passes": [
+     "19",
+     "21"
+    ],
+    "Dribbles (Successful)": [
+     "9 (6)",
+     "11 (2)"
+    ],
+    "Tackles (Successful)": [
+     "35 (15)",
+     "27 (8)"
+    ],
+    "Interceptions": [
+     "3",
+     "3"
+    ],
+    "Clearances": [
+     "25",
+     "21"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2053529122576515483",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2053529122576515483",
+     "title": "West Ham 0 - 1 Arsenal | Full Time | 1.4 - 1.5 xG",
+     "posted_utc": "2026-05-10T17:34:30.000Z",
+     "images": [
+      {
+       "file": "2026-05-10_west-ham_1.jpg",
+       "url": "https://pbs.twimg.com/media/HH-Z2bWXwAAMSym.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_2.jpg",
+       "url": "https://pbs.twimg.com/media/HH-Z2OJXQAI1cAW.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_3.jpg",
+       "url": "https://pbs.twimg.com/media/HH-Z2YaXcAIuqub.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_4.jpg",
+       "url": "https://pbs.twimg.com/media/HH-Z2XoXsAEPSC8.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2053606898734186980",
+     "title": "West Ham 0 (1.4)-(1.5) 1 Arsenal",
+     "posted_utc": "2026-05-10T22:43:33.000Z",
+     "images": [
+      {
+       "file": "2026-05-10_west-ham_5.jpg",
+       "url": "https://pbs.twimg.com/media/HH_glpQWMAAiOPd.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_6.jpg",
+       "url": "https://pbs.twimg.com/media/HH_glmQXAAACFN9.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_7.jpg",
+       "url": "https://pbs.twimg.com/media/HH_glpQXYAEnSHL.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_8.jpg",
+       "url": "https://pbs.twimg.com/media/HH_gltUWMAAhzxr.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2053608185475244109",
+     "title": "West Ham 0 - 1 Arsenal - Passing Networks",
+     "posted_utc": "2026-05-10T22:48:40.000Z",
+     "images": [
+      {
+       "file": "2026-05-10_west-ham_9.jpg",
+       "url": "https://pbs.twimg.com/media/HH_hu64W0AAKRZ-.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_10.jpg",
+       "url": "https://pbs.twimg.com/media/HH_hv9JXMAAd5vT.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_11.jpg",
+       "url": "https://pbs.twimg.com/media/HH_hu65WkAAgFUJ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_12.jpg",
+       "url": "https://pbs.twimg.com/media/HH_hweSWoAEq6JK.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2053609425345056876",
+     "title": "Arsenal - Attacking Contribution | West Ham 0 - 1 Arsenal",
+     "posted_utc": "2026-05-10T22:53:35.000Z",
+     "images": [
+      {
+       "file": "2026-05-10_west-ham_13.jpg",
+       "url": "https://pbs.twimg.com/media/HH_i4TFWcAAez3q.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_14.jpg",
+       "url": "https://pbs.twimg.com/media/HH_i4MzXsAAvxuG.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_15.jpg",
+       "url": "https://pbs.twimg.com/media/HH_i4MhWwAAZS9D.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_16.jpg",
+       "url": "https://pbs.twimg.com/media/HH_i4uyXAAEx4mv.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2053611934256177539",
+     "title": "West Ham 0 - 1 Arsenal - Shot Maps",
+     "posted_utc": "2026-05-10T23:03:34.000Z",
+     "images": [
+      {
+       "file": "2026-05-10_west-ham_17.jpg",
+       "url": "https://pbs.twimg.com/media/HH_lKv9XsAArFG1.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_18.jpg",
+       "url": "https://pbs.twimg.com/media/HH_lKpbWkAApans.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_19.jpg",
+       "url": "https://pbs.twimg.com/media/HH_lKehXAAAiEn-.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_20.jpg",
+       "url": "https://pbs.twimg.com/media/HH_lKjEWwAAG9o3.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2053614450398183689",
+     "title": "West Ham 0 - 1 Arsenal - Deserve to Win Meter",
+     "posted_utc": "2026-05-10T23:13:33.000Z",
+     "images": [
+      {
+       "file": "2026-05-10_west-ham_21.jpg",
+       "url": "https://pbs.twimg.com/media/HH_ndMeW4AAxMrv.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2053616966317813880",
+     "title": "Arsenal's Ground and Air Duels - West Ham (0 - 1) Arsenal",
+     "posted_utc": "2026-05-10T23:23:33.000Z",
+     "images": [
+      {
+       "file": "2026-05-10_west-ham_22.jpg",
+       "url": "https://pbs.twimg.com/media/HH_pvtEWcAEwCWy.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-10_west-ham_23.jpg",
+       "url": "https://pbs.twimg.com/media/HH_pvjJWUAAtzos.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-05-10_west-ham.md",
+   "highlights": "https://www.youtube.com/watch?v=k7qXyAnqFc8"
+  },
+  {
+   "date": "2026-05-05",
+   "season": "2025-26",
+   "competition": "Champions League",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Atletico",
+   "opponent": "Atletico",
+   "venue": "H",
+   "score": "1-0",
+   "xg": "1.7-0.9",
+   "image_count": 18,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "0"
+    ],
+    "Expected Goals": [
+     "1.7",
+     "0.9"
+    ],
+    "Shots": [
+     "13",
+     "9"
+    ],
+    "Shots On Target (PSxG)": [
+     "2 (0.9)",
+     "2 (0.3)"
+    ],
+    "Open Play Shots": [
+     "10",
+     "8"
+    ],
+    "Possession": [
+     "53.4%",
+     "46.6%"
+    ],
+    "Passes (Completed)": [
+     "461 (383)",
+     "402 (323)"
+    ],
+    "Field Tilt": [
+     "63.5%",
+     "36.5%"
+    ],
+    "Final Third Entries": [
+     "48",
+     "41"
+    ],
+    "xT Created": [
+     "1.5",
+     "1.0"
+    ],
+    "Progressive Passes": [
+     "19",
+     "26"
+    ],
+    "Dribbles (Successful)": [
+     "16 (6)",
+     "14 (4)"
+    ],
+    "Tackles (Successful)": [
+     "43 (17)",
+     "47 (21)"
+    ],
+    "Interceptions": [
+     "3",
+     "7"
+    ],
+    "Clearances": [
+     "25",
+     "18"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2051769113412792750",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2051769113412792750",
+     "title": "Arsenal 1 - 0 Atlético | Full Time | 1.7 - 0.9 xG",
+     "posted_utc": "2026-05-05T21:00:51.000Z",
+     "images": [
+      {
+       "file": "2026-05-05_atletico_1.jpg",
+       "url": "https://pbs.twimg.com/media/HHlY-JTXwAIDKi3.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_2.jpg",
+       "url": "https://pbs.twimg.com/media/HHlY-M6XUAcTa9K.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_3.jpg",
+       "url": "https://pbs.twimg.com/media/HHlY-lzWMAEnHkD.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_4.jpg",
+       "url": "https://pbs.twimg.com/media/HHlY-oqWcAArig7.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2051771300205486571",
+     "title": "Arsenal 1 (1.7)-(0.9) 0 Atlético",
+     "posted_utc": "2026-05-05T21:09:32.000Z",
+     "images": [
+      {
+       "file": "2026-05-05_atletico_5.jpg",
+       "url": "https://pbs.twimg.com/media/HHlbHoTXgAIniFo.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_6.jpg",
+       "url": "https://pbs.twimg.com/media/HHlbHh0WMAIF9xZ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_7.jpg",
+       "url": "https://pbs.twimg.com/media/HHlbHijWsAIjH-T.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_8.jpg",
+       "url": "https://pbs.twimg.com/media/HHlbHeSXYA0XaAH.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2051772253268816333",
+     "title": "Arsenal 1 - 0 Atlético - Passing Networks",
+     "posted_utc": "2026-05-05T21:13:19.000Z",
+     "images": [
+      {
+       "file": "2026-05-05_atletico_9.jpg",
+       "url": "https://pbs.twimg.com/media/HHlb_H9XwAcOMUC.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_10.jpg",
+       "url": "https://pbs.twimg.com/media/HHlb_BIXgAI71YH.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_11.jpg",
+       "url": "https://pbs.twimg.com/media/HHlb-5aWcAIMIc8.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_12.jpg",
+       "url": "https://pbs.twimg.com/media/HHlb-97WEAETrMg.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2051776026070430178",
+     "title": "Arsenal 1 - 0 Atlético - Shot Maps",
+     "posted_utc": "2026-05-05T21:28:19.000Z",
+     "images": [
+      {
+       "file": "2026-05-05_atletico_13.jpg",
+       "url": "https://pbs.twimg.com/media/HHlfawPXgAEsCta.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_14.jpg",
+       "url": "https://pbs.twimg.com/media/HHlfauTWQAYfOjV.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_15.jpg",
+       "url": "https://pbs.twimg.com/media/HHlfab1WYAUY-NW.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_16.jpg",
+       "url": "https://pbs.twimg.com/media/HHlfagYXUAYbcce.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2051781057314242638",
+     "title": "Arsenal's Ground and Air Duels - Arsenal (1 - 0) Atlético",
+     "posted_utc": "2026-05-05T21:48:18.000Z",
+     "images": [
+      {
+       "file": "2026-05-05_atletico_17.jpg",
+       "url": "https://pbs.twimg.com/media/HHlj_ttWIAIUglv.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-05_atletico_18.jpg",
+       "url": "https://pbs.twimg.com/media/HHlj_qLWUAE52Re.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-05-05_atletico.md",
+   "highlights": "https://www.youtube.com/watch?v=BVhEIv3YkaM"
+  },
+  {
+   "date": "2026-05-02",
+   "season": "2025-26",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Fulham",
+   "opponent": "Fulham",
+   "venue": "H",
+   "score": "3-0",
+   "xg": "3.4-0.5",
+   "image_count": 22,
+   "team_stats": {
+    "Goals": [
+     "3",
+     "0"
+    ],
+    "Expected Goals": [
+     "3.4",
+     "0.5"
+    ],
+    "Shots": [
+     "18",
+     "10"
+    ],
+    "Shots On Target (PSxG)": [
+     "9 (3.9)",
+     "1 (0.2)"
+    ],
+    "Open Play Shots": [
+     "8",
+     "5"
+    ],
+    "Possession": [
+     "54.7%",
+     "45.3%"
+    ],
+    "Passes (Completed)": [
+     "522 (452)",
+     "433 (350)"
+    ],
+    "Field Tilt": [
+     "63.5%",
+     "36.5%"
+    ],
+    "Final Third Entries": [
+     "60",
+     "36"
+    ],
+    "xT Created": [
+     "2.4",
+     "0.9"
+    ],
+    "Progressive Passes": [
+     "27",
+     "14"
+    ],
+    "Dribbles (Successful)": [
+     "18 (10)",
+     "4 (3)"
+    ],
+    "Tackles (Successful)": [
+     "23 (7)",
+     "56 (22)"
+    ],
+    "Interceptions": [
+     "10",
+     "5"
+    ],
+    "Clearances": [
+     "15",
+     "20"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2050643194673602564",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2050643194673602564",
+     "title": "Arsenal 3 - 0 Fulham | Full Time | 3.4 - 0.5 xG",
+     "posted_utc": "2026-05-02T18:26:51.000Z",
+     "images": [
+      {
+       "file": "2026-05-02_fulham_1.jpg",
+       "url": "https://pbs.twimg.com/media/HHVZHPYWMAAk0lf.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_2.jpg",
+       "url": "https://pbs.twimg.com/media/HHVZHJRXUAAlp1N.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_3.jpg",
+       "url": "https://pbs.twimg.com/media/HHVZHWLWIAAp5dy.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_4.jpg",
+       "url": "https://pbs.twimg.com/media/HHVZHVwWAAABKHv.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2050643875690078489",
+     "title": "Arsenal 3 (3.4)-(0.5) 0 Fulham",
+     "posted_utc": "2026-05-02T18:29:33.000Z",
+     "images": [
+      {
+       "file": "2026-05-02_fulham_5.jpg",
+       "url": "https://pbs.twimg.com/media/HHVZvCLWwAAE2Xv.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_6.jpg",
+       "url": "https://pbs.twimg.com/media/HHVZu7oXEAE4UhY.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_7.jpg",
+       "url": "https://pbs.twimg.com/media/HHVZu7cXMAAPfs0.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_8.jpg",
+       "url": "https://pbs.twimg.com/media/HHVZu9wWMAErtxz.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2050645970463928470",
+     "title": "Arsenal vs Fulham Shot Map, Arsenal 3-0 Fulham",
+     "posted_utc": "2026-05-02T18:37:53.000Z",
+     "images": [
+      {
+       "file": "2026-05-02_fulham_9.jpg",
+       "url": "https://pbs.twimg.com/media/HHVbo7IWcAEB7wZ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_10.jpg",
+       "url": "https://pbs.twimg.com/media/HHVbo1BWUAACRut.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_11.jpg",
+       "url": "https://pbs.twimg.com/media/HHVbouqWgAEqJ5R.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_12.jpg",
+       "url": "https://pbs.twimg.com/media/HHVbosxW8AEl_UG.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2050647789156048945",
+     "title": "Arsenal vs Fulham Passing Networks",
+     "posted_utc": "2026-05-02T18:45:06.000Z",
+     "images": [
+      {
+       "file": "2026-05-02_fulham_13.jpg",
+       "url": "https://pbs.twimg.com/media/HHVdSjPW8AEfgwZ.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_14.jpg",
+       "url": "https://pbs.twimg.com/media/HHVdSgoXIAELgAz.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_15.jpg",
+       "url": "https://pbs.twimg.com/media/HHVdS3KWQAA1pXT.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_16.jpg",
+       "url": "https://pbs.twimg.com/media/HHVdSvoWgAA0spv.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2050649037473272097",
+     "title": "Arsenal vs Fulham Attacking Participation",
+     "posted_utc": "2026-05-02T18:50:04.000Z",
+     "images": [
+      {
+       "file": "2026-05-02_fulham_17.jpg",
+       "url": "https://pbs.twimg.com/media/HHVebTQWMAApT1N.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_18.jpg",
+       "url": "https://pbs.twimg.com/media/HHVebRgXYAACOP-.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_19.jpg",
+       "url": "https://pbs.twimg.com/media/HHVebY-XkAABOh2.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2050650295273693247",
+     "title": "Arsenal vs Fulham Deserve to win-o-meter",
+     "posted_utc": "2026-05-02T18:55:04.000Z",
+     "images": [
+      {
+       "file": "2026-05-02_fulham_20.jpg",
+       "url": "https://pbs.twimg.com/media/HHVfkpqXkAAROyG.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2050666467591397816",
+     "title": "The MLS Performance vs Fulham",
+     "posted_utc": "2026-05-02T19:59:20.000Z",
+     "images": [
+      {
+       "file": "2026-05-02_fulham_21.jpg",
+       "url": "https://pbs.twimg.com/media/HHVuR1JXoAAa1mM.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-05-02_fulham_22.jpg",
+       "url": "https://pbs.twimg.com/media/HHVuSBgWgAAtEyv.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-05-02_fulham.md",
+   "highlights": "https://www.youtube.com/watch?v=sGnCdeEJuGs"
+  },
+  {
+   "date": "2026-04-29",
+   "season": "2025-26",
+   "competition": "Champions League",
+   "team": "Men",
+   "home": "Atletico",
+   "away": "Arsenal",
+   "opponent": "Atletico",
+   "venue": "A",
+   "score": "1-1",
+   "xg": "2.3-1.6",
+   "image_count": 8,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "1"
+    ],
+    "Expected Goals": [
+     "2.3",
+     "1.6"
+    ],
+    "Shots": [
+     "18",
+     "11"
+    ],
+    "Shots On Target (PSxG)": [
+     "4 (1.9)",
+     "2 (0.9)"
+    ],
+    "Open Play Shots": [
+     "13",
+     "10"
+    ],
+    "Possession": [
+     "51.6%",
+     "48.4%"
+    ],
+    "Passes (Completed)": [
+     "525 (430)",
+     "493 (432)"
+    ],
+    "Field Tilt": [
+     "44.7%",
+     "55.3%"
+    ],
+    "Final Third Entries": [
+     "38",
+     "62"
+    ],
+    "xT Created": [
+     "1.3",
+     "1.2"
+    ],
+    "Progressive Passes": [
+     "18",
+     "18"
+    ],
+    "Dribbles (Successful)": [
+     "8 (6)",
+     "21 (9)"
+    ],
+    "Tackles (Successful)": [
+     "46 (21)",
+     "29 (7)"
+    ],
+    "Interceptions": [
+     "9",
+     "10"
+    ],
+    "Clearances": [
+     "5",
+     "21"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2049595624111157268",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2049595624111157268",
+     "title": "Atlético 1 - 1 Arsenal | Full Time | 2.3 - 1.6 xG",
+     "posted_utc": "2026-04-29T21:04:11.000Z",
+     "images": [
+      {
+       "file": "2026-04-29_atletico_1.jpg",
+       "url": "https://pbs.twimg.com/media/HHGgWkYXsAEvT2b.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-29_atletico_2.jpg",
+       "url": "https://pbs.twimg.com/media/HHGgWeoWAAAumPl.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-29_atletico_3.jpg",
+       "url": "https://pbs.twimg.com/media/HHGgWj2XcAA19pt.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-29_atletico_4.jpg",
+       "url": "https://pbs.twimg.com/media/HHGgWm6W4AAT9Ka.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2049596666089525416",
+     "title": "Atlético 1 (2.3)-(1.6) 1 Arsenal - Match Stats",
+     "posted_utc": "2026-04-29T21:08:19.000Z",
+     "images": [
+      {
+       "file": "2026-04-29_atletico_5.jpg",
+       "url": "https://pbs.twimg.com/media/HHGhTUmXUAAoi2R.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-29_atletico_6.jpg",
+       "url": "https://pbs.twimg.com/media/HHGhTG_WUAAPZVT.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-29_atletico_7.jpg",
+       "url": "https://pbs.twimg.com/media/HHGhTRzW4AA-2b8.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-29_atletico_8.jpg",
+       "url": "https://pbs.twimg.com/media/HHGhTIwXcAAE4D6.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-04-29_atletico.md",
+   "highlights": "https://www.youtube.com/watch?v=GB6IORn1zIc"
+  },
+  {
+   "date": "2026-04-25",
+   "season": "2025-26",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Arsenal",
+   "away": "Newcastle",
+   "opponent": "Newcastle",
+   "venue": "H",
+   "score": "1-0",
+   "xg": "0.7-1.0",
+   "image_count": 23,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "0"
+    ],
+    "Expected Goals": [
+     "0.7",
+     "1.0"
+    ],
+    "Shots": [
+     "11",
+     "13"
+    ],
+    "Shots On Target (PSxG)": [
+     "4 (1.2)",
+     "3 (0.2)"
+    ],
+    "Open Play Shots": [
+     "7",
+     "9"
+    ],
+    "Possession": [
+     "45.3%",
+     "54.7%"
+    ],
+    "Passes (Completed)": [
+     "423 (333)",
+     "511 (425)"
+    ],
+    "Field Tilt": [
+     "49.4%",
+     "50.6%"
+    ],
+    "Final Third Entries": [
+     "50",
+     "60"
+    ],
+    "xT Created": [
+     "1.3",
+     "1.4"
+    ],
+    "Progressive Passes": [
+     "18",
+     "22"
+    ],
+    "Dribbles (Successful)": [
+     "14 (5)",
+     "16 (3)"
+    ],
+    "Tackles (Successful)": [
+     "40 (15)",
+     "30 (14)"
+    ],
+    "Interceptions": [
+     "10",
+     "12"
+    ],
+    "Clearances": [
+     "26",
+     "21"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2049143597149135056",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2049143597149135056",
+     "title": "Arsenal 1 - 0 Newcastle | Full Time | 0.7 - 1.0 xG",
+     "posted_utc": "2026-04-28T15:07:59.000Z",
+     "images": [
+      {
+       "file": "2026-04-25_newcastle_1.jpg",
+       "url": "https://pbs.twimg.com/media/HHAFPQHWgAAdEIC.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_2.jpg",
+       "url": "https://pbs.twimg.com/media/HHAFPAbWIAEQlR6.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_3.jpg",
+       "url": "https://pbs.twimg.com/media/HHAFPSVXEAAbUpI.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_4.jpg",
+       "url": "https://pbs.twimg.com/media/HHAFPQLXIAAHu3b.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2049144267814195677",
+     "title": "Arsenal 1 (0.7)-(1.0) 0 Newcastle",
+     "posted_utc": "2026-04-28T15:10:39.000Z",
+     "images": [
+      {
+       "file": "2026-04-25_newcastle_5.jpg",
+       "url": "https://pbs.twimg.com/media/HHAF1IdW0AADKED.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_6.jpg",
+       "url": "https://pbs.twimg.com/media/HHAF0-bX0AATje4.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_7.jpg",
+       "url": "https://pbs.twimg.com/media/HHAF1FHWUAAqAMs.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_8.jpg",
+       "url": "https://pbs.twimg.com/media/HHAF2bnXsAEZ-47.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2049145522145944001",
+     "title": "Arsenal 1 - 0 Newcastle - Passing Networks",
+     "posted_utc": "2026-04-28T15:15:38.000Z",
+     "images": [
+      {
+       "file": "2026-04-25_newcastle_9.jpg",
+       "url": "https://pbs.twimg.com/media/HHAG-PDXMAAgAik.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_10.jpg",
+       "url": "https://pbs.twimg.com/media/HHAG-SMXUAATJUE.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_11.jpg",
+       "url": "https://pbs.twimg.com/media/HHAG-OiW8AE9PWN.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_12.jpg",
+       "url": "https://pbs.twimg.com/media/HHAG_XtXMAANrDb.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2049146764595257651",
+     "title": "Arsenal - Attacking Contribution | Arsenal 1 - 0 Newcastle",
+     "posted_utc": "2026-04-28T15:20:34.000Z",
+     "images": [
+      {
+       "file": "2026-04-25_newcastle_13.jpg",
+       "url": "https://pbs.twimg.com/media/HHAIHl6XEAA-UTd.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_14.jpg",
+       "url": "https://pbs.twimg.com/media/HHAIHevXoAAirWC.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_15.jpg",
+       "url": "https://pbs.twimg.com/media/HHAIHbkWcAEMcg6.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_16.jpg",
+       "url": "https://pbs.twimg.com/media/HHAIHtCWgAIAXzu.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2049149295912259635",
+     "title": "Arsenal 1 - 0 Newcastle - Shot Maps",
+     "posted_utc": "2026-04-28T15:30:38.000Z",
+     "images": [
+      {
+       "file": "2026-04-25_newcastle_17.jpg",
+       "url": "https://pbs.twimg.com/media/HHAKaPYWIAA6Ehg.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_18.jpg",
+       "url": "https://pbs.twimg.com/media/HHAKaf2XoAAvCUD.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_19.jpg",
+       "url": "https://pbs.twimg.com/media/HHAKbL1WwAEqdUx.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_20.jpg",
+       "url": "https://pbs.twimg.com/media/HHAKZ8BX0AA4NIb.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2049151797709701374",
+     "title": "Arsenal 1 - 0 Newcastle - Deserve to Win Meter",
+     "posted_utc": "2026-04-28T15:40:34.000Z",
+     "images": [
+      {
+       "file": "2026-04-25_newcastle_21.jpg",
+       "url": "https://pbs.twimg.com/media/HHAMsm1WcAA3qps.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2049154310622056747",
+     "title": "Arsenal's Ground and Air Duels - Arsenal (1 - 0) Newcastle",
+     "posted_utc": "2026-04-28T15:50:33.000Z",
+     "images": [
+      {
+       "file": "2026-04-25_newcastle_22.jpg",
+       "url": "https://pbs.twimg.com/media/HHAO-87XsAAXyvy.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-04-25_newcastle_23.jpg",
+       "url": "https://pbs.twimg.com/media/HHAO-9KXgAArAt4.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-04-25_newcastle.md",
+   "highlights": "https://www.youtube.com/watch?v=a68a9iXJ1fU"
   }
+ ],
+ "default_season": "2026-27",
+ "seasons": [
+  "2026-27",
+  "2025-26"
  ]
 }

@@ -14,10 +14,16 @@ export function regulationScore(score) {
   };
 }
 
+export function arsenalIsHome(match) {
+  if (match?.home === "Arsenal") return true;
+  if (match?.away === "Arsenal") return false;
+  return match?.venue === "H";
+}
+
 export function arsenalView(match) {
   const { homeGoals, awayGoals, shootout } = regulationScore(match.score);
   const xgParts = match.xg ? String(match.xg).split("-") : [null, null];
-  const atHome = match.venue === "H";
+  const atHome = arsenalIsHome(match);
   const goalsFor = atHome ? homeGoals : awayGoals;
   const goalsAgainst = atHome ? awayGoals : homeGoals;
   const xgFor = atHome ? xgParts[0] : xgParts[1];
