@@ -23,8 +23,8 @@
     "champions_league": 15,
     "fa_cup": 4,
     "league_cup": 6,
-    "done": 38,
-    "todo": 25
+    "done": 50,
+    "todo": 13
   },
   "discrepancies": [
     {
@@ -201,7 +201,7 @@
       "home": "Arsenal",
       "away": "Brighton",
       "score": "2-0",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-11-01",
@@ -212,7 +212,7 @@
       "home": "Burnley",
       "away": "Arsenal",
       "score": "0-2",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-11-04",
@@ -223,7 +223,7 @@
       "home": "Slavia",
       "away": "Arsenal",
       "score": "0-3",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-11-08",
@@ -234,7 +234,7 @@
       "home": "Sunderland",
       "away": "Arsenal",
       "score": "2-2",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-11-23",
@@ -245,7 +245,7 @@
       "home": "Arsenal",
       "away": "Tottenham",
       "score": "4-1",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-11-26",
@@ -256,7 +256,7 @@
       "home": "Arsenal",
       "away": "Bayern",
       "score": "3-1",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-11-30",
@@ -267,7 +267,7 @@
       "home": "Chelsea",
       "away": "Arsenal",
       "score": "1-1",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-12-03",
@@ -278,7 +278,7 @@
       "home": "Arsenal",
       "away": "Brentford",
       "score": "2-0",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-12-06",
@@ -289,7 +289,7 @@
       "home": "Villa",
       "away": "Arsenal",
       "score": "2-1",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-12-10",
@@ -300,7 +300,7 @@
       "home": "Brugge",
       "away": "Arsenal",
       "score": "0-3",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-12-13",
@@ -311,7 +311,7 @@
       "home": "Arsenal",
       "away": "Wolves",
       "score": "2-1",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-12-20",
@@ -322,7 +322,7 @@
       "home": "Everton",
       "away": "Arsenal",
       "score": "0-1",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-12-23",
