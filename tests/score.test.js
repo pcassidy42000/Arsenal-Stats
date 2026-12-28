@@ -72,6 +72,22 @@ test("no matches yields zeroes", () => {
   assert.deepEqual(ratesOf([]), { ppg: "0.00", gfg: "0.00", gag: "0.00" });
 });
 
+test("neutral venue uses the listed home side for Arsenal-first scores", () => {
+  const view = arsenalView({
+    venue: "N",
+    home: "Paris SG",
+    away: "Arsenal",
+    score: "1-1 (4-3 pens)",
+    xg: "1.2-0.9",
+  });
+  assert.equal(view.goalsFor, 1);
+  assert.equal(view.goalsAgainst, 1);
+  assert.equal(view.xgFor, "0.9");
+  assert.equal(view.xgAgainst, "1.2");
+  assert.equal(view.result, "D");
+  assert.equal(view.shootout, true);
+});
+
 test("newer dates sort first", () => {
   const ordered = [
     { date: "2026-10-24" },

@@ -45,7 +45,14 @@ ALLOWED_COMPETITIONS = {
     "Premier League",
     "Champions League",
     "League Cup",
+    "FA Cup",
 }
+ALLOWED_SEASONS = {"2026-27", "2025-26"}
+DEFAULT_SEASON = "2026-27"
+SCORE_RE = re.compile(
+    r"^(\d+)-(\d+)(?:\s*\((\d+)-(\d+)\s*(?:pens?|penalties|pso|p)\))?$",
+    re.IGNORECASE,
+)
 
 
 def die(message: str, code: int = 1) -> None:
@@ -57,7 +64,9 @@ def load_db() -> dict:
     if not DATA_PATH.exists():
         return {
             "source": "@scottjwillis (Cannon Stats) post-match posts on X",
-            "season": "2026-27",
+            "season": DEFAULT_SEASON,
+            "default_season": DEFAULT_SEASON,
+            "seasons": ["2026-27", "2025-26"],
             "generated": "",
             "note": "Team stats transcribed from the Full Time card where available; null = not transcribed.",
             "matches": [],
@@ -179,12 +188,16 @@ def normalize_match(raw: dict) -> dict:
     if missing:
         die(f"match is missing {', '.join(missing)}")
     venue = str(raw["venue"]).strip().upper()
-    if venue not in {"H", "A"}:
-        die("venue must be H or A")
-    score = str(raw["score"]).replace("–", "-").replace("—", "-").replace(" ", "")
-    parts = score.split("-")
-    if len(parts) != 2 or not all(part.isdigit() for part in parts):
-        die(f"score must look like 2-1, got {raw['score']!r}")
+    if venue not in {"H", "A", "N"}:
+        die("venue must be H, A, or N")
+    score = str(raw["score"]).replace("–", "-").replace("—", "-").strip()
+    score = re.sub(r"\s+", " ", score)
+    compact = score.replace(" ", "")
+    if not SCORE_RE.match(compact) and not SCORE_RE.match(score):
+        die(f"score must look like 2-1 or 1-1 (4-3 pens), got {raw['score']!r}")
+    score = compact.replace("(", " (").replace("pens)", " pens)").replace("pen)", " pens)")
+    if "( " in score:
+        score = score.replace("( ", "(")
     opponent = str(raw["opponent"]).strip()
     home = str(raw.get("home") or ("Arsenal" if venue == "H" else opponent)).strip()
     away = str(raw.get("away") or ("Arsenal" if venue == "A" else opponent)).strip()
@@ -192,11 +205,18 @@ def normalize_match(raw: dict) -> dict:
         die("home match must have home=Arsenal")
     if venue == "A" and away != "Arsenal":
         die("away match must have away=Arsenal")
+    if venue == "N" and "Arsenal" not in {home, away}:
+        die("neutral match must list Arsenal as home or away")
+    if home == away:
+        die("home and away must be different teams")
     competition = str(raw["competition"]).strip()
     if competition not in ALLOWED_COMPETITIONS:
         die(
             "competition must be one of: " + ", ".join(sorted(ALLOWED_COMPETITIONS))
         )
+    season = str(raw.get("season") or DEFAULT_SEASON).strip()
+    if season not in ALLOWED_SEASONS:
+        die("season must be one of: " + ", ".join(sorted(ALLOWED_SEASONS)))
     posts = []
     seen_files = set()
     for index, post in enumerate(raw["posts"], start=1):
@@ -227,6 +247,7 @@ def normalize_match(raw: dict) -> dict:
     image_count = sum(len(post["images"]) for post in posts)
     return {
         "date": str(raw["date"]).strip(),
+        "season": season,
         "competition": competition,
         "team": "Men",
         "home": home,
@@ -348,9 +369,15 @@ def add_match(path: Path) -> None:
     attach_report(raw, match, path)
     attach_highlights(raw, match)
     db = load_db()
-    dates = [existing["date"] for existing in db.get("matches", [])]
-    if match["date"] in dates:
-        die(f"a match on {match['date']} is already in data/matches.json")
+    existing_keys = {
+        (existing.get("season") or db.get("season") or DEFAULT_SEASON, existing["date"])
+        for existing in db.get("matches", [])
+    }
+    if (match["season"], match["date"]) in existing_keys:
+        die(f"a {match['season']} match on {match['date']} is already in data/matches.json")
+    db.setdefault("default_season", DEFAULT_SEASON)
+    db.setdefault("seasons", ["2026-27", "2025-26"])
+    db["season"] = db.get("default_season") or DEFAULT_SEASON
     filenames = {name for name, _url in iter_images(db)}
     for post in match["posts"]:
         for image in post["images"]:

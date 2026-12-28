@@ -142,13 +142,13 @@ a { color: var(--gold); }
   backdrop-filter: blur(8px);
 }
 
-.views, .filters {
+.views, .filters, .seasons {
   display: flex;
   gap: 6px;
   flex-wrap: wrap;
 }
 
-.views button, .filters button, .nudge, .lb-nav, .lb-close, .match-chip, .report-close {
+.views button, .filters button, .seasons button, .nudge, .lb-nav, .lb-close, .match-chip, .report-close {
   border: 1px solid var(--line);
   background: var(--panel);
   border-radius: 999px;
@@ -156,13 +156,13 @@ a { color: var(--gold); }
   cursor: pointer;
 }
 
-.views button[aria-pressed="true"], .filters button[aria-pressed="true"], .match-chip[aria-pressed="true"] {
+.views button[aria-pressed="true"], .filters button[aria-pressed="true"], .seasons button[aria-pressed="true"], .match-chip[aria-pressed="true"] {
   background: var(--red);
   border-color: var(--red);
   color: white;
 }
 
-.views button:focus-visible, .filters button:focus-visible, .thumb:focus-visible, .match-chip:focus-visible, .lb-nav:focus-visible, .lb-close:focus-visible, .nudge:focus-visible, .report-btn:focus-visible, .report-close:focus-visible {
+.views button:focus-visible, .filters button:focus-visible, .seasons button:focus-visible, .thumb:focus-visible, .match-chip:focus-visible, .lb-nav:focus-visible, .lb-close:focus-visible, .nudge:focus-visible, .report-btn:focus-visible, .report-close:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 2px;
 }
@@ -220,6 +220,7 @@ a { color: var(--gold); }
 .comp[data-comp="Champions League"] { color: #b7c9ff; border-color: rgba(120, 150, 255, 0.45); }
 .comp[data-comp="League Cup"] { color: var(--gold); }
 .comp[data-comp="Community Shield"] { color: #f3efe6; border-color: rgba(255, 255, 255, 0.2); }
+.comp[data-comp="FA Cup"] { color: #f0d7a2; border-color: rgba(228, 194, 122, 0.45); }
 
 .opponent {
   display: flex;
