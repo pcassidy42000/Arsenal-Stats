@@ -23,8 +23,8 @@
     "champions_league": 15,
     "fa_cup": 4,
     "league_cup": 6,
-    "done": 50,
-    "todo": 13
+    "done": 63,
+    "todo": 0
   },
   "discrepancies": [
     {
@@ -58,7 +58,7 @@
       "home": "Man Utd",
       "away": "Arsenal",
       "score": "0-1",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-08-23",
@@ -69,7 +69,7 @@
       "home": "Arsenal",
       "away": "Leeds",
       "score": "5-0",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-08-31",
@@ -80,7 +80,7 @@
       "home": "Liverpool",
       "away": "Arsenal",
       "score": "1-0",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-09-13",
@@ -91,7 +91,7 @@
       "home": "Arsenal",
       "away": "Forest",
       "score": "3-0",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-09-16",
@@ -102,7 +102,7 @@
       "home": "Athletic",
       "away": "Arsenal",
       "score": "0-2",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-09-21",
@@ -113,7 +113,7 @@
       "home": "Arsenal",
       "away": "Man City",
       "score": "1-1",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-09-24",
@@ -124,7 +124,7 @@
       "home": "Port Vale",
       "away": "Arsenal",
       "score": "0-2",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-09-28",
@@ -135,7 +135,7 @@
       "home": "Newcastle",
       "away": "Arsenal",
       "score": "1-2",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-10-01",
@@ -146,7 +146,7 @@
       "home": "Arsenal",
       "away": "Olympiacos",
       "score": "2-0",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-10-04",
@@ -157,7 +157,7 @@
       "home": "Arsenal",
       "away": "West Ham",
       "score": "2-0",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-10-18",
@@ -168,7 +168,7 @@
       "home": "Fulham",
       "away": "Arsenal",
       "score": "0-1",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-10-21",
@@ -179,7 +179,7 @@
       "home": "Arsenal",
       "away": "Atletico",
       "score": "4-0",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-10-26",
@@ -190,7 +190,7 @@
       "home": "Arsenal",
       "away": "Palace",
       "score": "1-0",
-      "status": "todo"
+      "status": "done"
     },
     {
       "date": "2025-10-29",
