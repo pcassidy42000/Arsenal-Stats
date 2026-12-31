@@ -5,6 +5,227 @@
  "note": "Team stats transcribed from the Full Time card where available; null = not transcribed.",
  "matches": [
   {
+   "date": "2026-12-30",
+   "season": "2026-27",
+   "competition": "Premier League",
+   "team": "Men",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "opponent": "Fulham",
+   "venue": "A",
+   "score": "1-2",
+   "xg": "1.0-2.5",
+   "image_count": 23,
+   "team_stats": {
+    "Goals": [
+     "1",
+     "2"
+    ],
+    "Expected Goals": [
+     "1.0",
+     "2.5"
+    ],
+    "Shots": [
+     "8",
+     "15"
+    ],
+    "Shots On Target (PSxG)": [
+     "1 (0.8)",
+     "8 (3.5)"
+    ],
+    "Open Play Shots": [
+     "5",
+     "14"
+    ],
+    "Possession": [
+     "44.7%",
+     "55.3%"
+    ],
+    "Passes (Completed)": [
+     "460 (356)",
+     "568 (484)"
+    ],
+    "Field Tilt": [
+     "35.8%",
+     "64.2%"
+    ],
+    "Final Third Entries": [
+     "40",
+     "78"
+    ],
+    "xT Created": [
+     "1.4",
+     "2.3"
+    ],
+    "Progressive Passes": [
+     "25",
+     "44"
+    ],
+    "Dribbles (Successful)": [
+     "12 (6)",
+     "17 (9)"
+    ],
+    "Tackles (Successful)": [
+     "42 (16)",
+     "30 (11)"
+    ],
+    "Interceptions": [
+     "5",
+     "10"
+    ],
+    "Clearances": [
+     "27",
+     "25"
+    ]
+   },
+   "full_time_post": "https://x.com/scottjwillis/status/2138385560901206430",
+   "posts": [
+    {
+     "url": "https://x.com/scottjwillis/status/2138385560901206430",
+     "title": "Fulham 1 - 2 Arsenal | Full Time | 1.0 - 2.5 xG",
+     "posted_utc": "2026-12-30T21:23:41.000Z",
+     "images": [
+      {
+       "file": "2026-12-30_fulham_1.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0SVP9WYAAIykK.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_2.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0SVQDXYAARtPL.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_3.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0SVPmWAAAXRmU.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_4.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0SVQCWoAA0ggM.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2138386404698714113",
+     "title": "Fulham 1 (1.0)-(2.5) 2 Arsenal",
+     "posted_utc": "2026-12-30T21:27:02.000Z",
+     "images": [
+      {
+       "file": "2026-12-30_fulham_5.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0TGZZWgAEkZy7.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_6.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0TGZTXIAA3k4n.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_7.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0TGZpWAAAwyE0.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_8.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0TGZUXQAAJMHy.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2138387678664044704",
+     "title": "Fulham 1 - 2 Arsenal - Passing Networks",
+     "posted_utc": "2026-12-30T21:32:06.000Z",
+     "images": [
+      {
+       "file": "2026-12-30_fulham_9.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0UQhWW4AA1HcD.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_10.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0UQhYXsAE1-IK.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_11.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0UQhdWgAAuA7F.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_12.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0UQhgXoAAZGlN.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2138388922426065266",
+     "title": "Arsenal - Attacking Contribution | Fulham 1 - 2 Arsenal",
+     "posted_utc": "2026-12-30T21:37:03.000Z",
+     "images": [
+      {
+       "file": "2026-12-30_fulham_13.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0VY6gXcAAvs1_.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_14.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0VY6fWMAATxVh.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_15.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0VY6eXYAAM9_v.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_16.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0VY6VXkAA9GZ9.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2138391437506982021",
+     "title": "Fulham 1 - 2 Arsenal - Shot Maps",
+     "posted_utc": "2026-12-30T21:47:02.000Z",
+     "images": [
+      {
+       "file": "2026-12-30_fulham_17.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0XrS8WUAAnXkA.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_18.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0XrSgWAAAOBqM.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_19.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0XrSqXwAELdJT.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_20.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0XrTYXUAEVsld.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2138393961710358880",
+     "title": "Fulham 1 - 2 Arsenal - Deserve to Win Meter",
+     "posted_utc": "2026-12-30T21:57:04.000Z",
+     "images": [
+      {
+       "file": "2026-12-30_fulham_21.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0Z-OBXkAAefgX.jpg?format=jpg&name=orig"
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/scottjwillis/status/2138396475591680187",
+     "title": "Arsenal's Ground and Air Duels - Fulham (1 - 2) Arsenal",
+     "posted_utc": "2026-12-30T22:07:03.000Z",
+     "images": [
+      {
+       "file": "2026-12-30_fulham_22.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0cQnyXEAANXLv.jpg?format=jpg&name=orig"
+      },
+      {
+       "file": "2026-12-30_fulham_23.jpg",
+       "url": "https://pbs.twimg.com/media/Ha0cQnpXQAEq67z.jpg?format=jpg&name=orig"
+      }
+     ]
+    }
+   ],
+   "report": "2026-12-30_fulham.md",
+   "highlights": "https://www.youtube.com/watch?v=uayIccobeSM"
+  },
+  {
    "date": "2026-12-27",
    "competition": "Premier League",
    "team": "Men",

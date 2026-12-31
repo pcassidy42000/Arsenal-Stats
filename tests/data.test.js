@@ -9,7 +9,7 @@ test("default season stays 2026-27", () => {
   assert.equal(matches.default_season || matches.season, "2026-27");
   const current = matches.matches.filter((match) => (match.season || "2026-27") === "2026-27");
   assert.ok(current.length >= 24);
-  assert.equal(current[0].date, "2026-12-27");
+  assert.equal(current[0].date, "2026-12-30");
   assert.equal(current.at(-1).date, "2026-08-16");
 });
 
